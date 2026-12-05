@@ -6,9 +6,7 @@ An interactive Power BI dashboard that analyses sales for **Mazaj**, a restauran
 
 ## Dashboard preview
 
-> Screenshots coming soon. They will be added to the `screenshots/` folder and shown here.
-
-<!-- ![Overview page](screenshots/overview.png) -->
+![Dashboard overview](screenshots/dashboard-overview.jpg)
 
 ## Business questions the dashboard answers
 
