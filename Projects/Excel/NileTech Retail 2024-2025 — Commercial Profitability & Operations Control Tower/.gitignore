@@ -1,0 +1,11 @@
+# Microsoft Excel temporary lock & backup files
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+*.tmp
+*.bak
+
+# OS-generated clutter
+.DS_Store
+Thumbs.db
+desktop.ini
