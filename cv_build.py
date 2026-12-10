@@ -70,7 +70,8 @@ EG_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main
 MAZAJ_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/PowerBI/"
               "Mazaj%20Restaurant%20Sales%20Analysis%20%E2%80%94%206%20Branches%2C%20150k%20Orders%20"
               "(2022-2024)")
-OLIST_REPO = "https://github.com/KhaledAbdulAal/olist-ecommerce-analysis"
+OLIST_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/Python/"
+             "Olist%20E-Commerce%20Performance%20Analysis%20%E2%80%94%2099%2C441%20Orders%20(2016-2018)")
 
 PROJECTS = [
     ("NileTech Retail 2024-2025: Commercial Profitability &amp; Operations Dashboard | Microsoft Excel", [
@@ -117,7 +118,7 @@ PROJECTS = [
         "Recommended a 48-hour dispatch SLA in late-prone regions (Rio de Janeiro, Nordeste) and Day-14/45 "
         "retention triggers.",
         "Tools: Python, Pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn, Plotly, Jupyter.",
-    ], "github.com/KhaledAbdulAal/olist-ecommerce-analysis", OLIST_REPO),
+    ], "github.com/KhaledAbdulAal/KhaledAbdulAal.github.io", OLIST_REPO),
 
     ("Phone Prices Analysis | Python", [
         "End-to-end preprocessing and exploratory analysis of a phone prices dataset in Python. Handled "
