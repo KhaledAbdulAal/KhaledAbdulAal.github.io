@@ -1,0 +1,24 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Data: raw files come from Kaggle, processed files are rebuilt by the notebooks
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
