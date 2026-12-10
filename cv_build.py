@@ -59,7 +59,6 @@ EXPERIENCE = [
     ]),
     ("Freelance Data Analyst, Khamsat and Mostaql", "October 2024 - Present", [
         "Data analysis work for clients on the Khamsat and Mostaql freelance platforms.",
-        "Completed 15+ projects with a 5-star rating.",
     ]),
 ]
 
