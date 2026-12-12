@@ -72,6 +72,8 @@ MAZAJ_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/m
               "(2022-2024)")
 OLIST_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/Python/"
              "Olist%20E-Commerce%20Performance%20Analysis%20%E2%80%94%2099%2C441%20Orders%20(2016-2018)")
+HOTEL_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/Python/"
+              "Hotel%20Booking%20Demand%20Analysis%20%E2%80%94%20119%2C390%20Bookings%20(2015-2017)")
 
 PROJECTS = [
     ("NileTech Retail 2024-2025: Commercial Profitability &amp; Operations Dashboard | Microsoft Excel", [
@@ -119,6 +121,16 @@ PROJECTS = [
         "retention triggers.",
         "Tools: Python, Pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn, Plotly, Jupyter.",
     ], "github.com/KhaledAbdulAal/KhaledAbdulAal.github.io", OLIST_REPO),
+
+    ("Hotel Booking Demand Analysis: 119,390 Bookings at Two Portuguese Hotels (2015-2017) | Python", [
+        "Analyzed 119,390 bookings from July 2015 to August 2017 at a Lisbon city hotel and an Algarve "
+        "resort in Python, from a data quality audit through exploratory analysis across eight business "
+        "areas and five SciPy hypothesis tests.",
+        "Found that only 60.85% of EUR 42.71M in booked room value converts into recognised revenue, with "
+        "EUR 16.72M lost to cancellations: the 14,586 Non Refund group blocks cancel at 99.36%, and "
+        "bookings made more than 90 days out cancel at 44.74%-67.65%.",
+        "Tools: Python, Pandas, NumPy, SciPy, Matplotlib, Plotly, Hypothesis Testing, Jupyter.",
+    ], "github.com/KhaledAbdulAal/KhaledAbdulAal.github.io", HOTEL_REPO),
 
     ("Phone Prices Analysis | Python", [
         "End-to-end preprocessing and exploratory analysis of a phone prices dataset in Python. Handled "
