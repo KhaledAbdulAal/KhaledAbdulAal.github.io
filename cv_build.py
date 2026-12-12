@@ -50,7 +50,7 @@ SKILLS = (
 EXPERIENCE = [
     ("Data Analysis Instructor, Data Route Academy", "May 2025 - Present", [
         "Delivered practical training in data analysis using Excel, Python, SQL and Power BI.",
-        "Designed and teach a 25-lecture Data Analysis diploma and a 24-hour Excel course covering Excel, "
+        "Designed and teach a 24-lecture Data Analysis diploma and a 24-hour Excel course covering Excel, "
         "Python, SQL, Power BI and Statistics.",
         "Designed hands-on exercises, assignments and real-world projects that simulate Data Analyst tasks "
         "and workflows.",
