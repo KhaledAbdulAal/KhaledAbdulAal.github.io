@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints & temporary exports
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+.jupyter/
+
+# Raw dataset files (see data/README.md for download instructions)
+data/*.csv
+data/*.xlsx
+data/*.parquet
+*.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables & sensitive configuration
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
