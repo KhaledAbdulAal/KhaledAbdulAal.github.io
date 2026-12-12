@@ -17,6 +17,12 @@ This end-to-end Microsoft Excel analytics project audits and cleans **4,245 raw 
 
 > **Interactive Workbook:** Download [`dashboard/NileTech_Retail_2024_2025_Actionable_Dashboard.xlsx`](dashboard/NileTech_Retail_2024_2025_Actionable_Dashboard.xlsx) and open in Microsoft Excel Desktop to slice KPIs and diagnostic tables dynamically using the 4 dashboard dropdown controls (`Year`, `Region`, `Customer_Segment`, `Channel_Type`).
 
+### Executive Presentation Deck
+A 12-slide business report built from the same workbook: the business question, the audit trail behind the 4,200 orders, the three headline numbers (`+13.70%` net revenue, `-56 bps` blended margin, `34.17%` order leakage), then the pricing, category and regional diagnostics and the three prioritised actions in order of value.
+
+- [`reports/NileTech_Retail_2024-2025_Report.pptx`](reports/NileTech_Retail_2024-2025_Report.pptx) — editable PowerPoint
+- [`reports/NileTech_Retail_2024-2025_Report.pdf`](reports/NileTech_Retail_2024-2025_Report.pdf) — PDF copy for quick reading
+
 ---
 
 ## 3. Headline KPIs (2024–2025 Realized Performance)
@@ -77,8 +83,11 @@ NileTech_Retail_2024_2025/
 │   └── NileTech_Retail_2024_2025_Actionable_Dashboard.xlsx
 ├── data/
 │   └── NileTech_Retail_2024_2025_Raw_Dataset.xlsx
-└── docs/
-    └── Data_Dictionary.md
+├── docs/
+│   └── Data_Dictionary.md
+└── reports/
+    ├── NileTech_Retail_2024-2025_Report.pptx
+    └── NileTech_Retail_2024-2025_Report.pdf
 ```
 
 ---
