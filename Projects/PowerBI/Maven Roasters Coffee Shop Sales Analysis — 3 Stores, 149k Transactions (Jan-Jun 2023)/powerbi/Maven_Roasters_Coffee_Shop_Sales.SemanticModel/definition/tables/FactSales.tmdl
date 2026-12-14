@@ -1,0 +1,80 @@
+table FactSales
+	lineageTag: ef10e0c6-8564-49ce-8df5-91791bc58836
+
+	column TransactionID
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: TransactionID
+
+	column TransactionDate
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: TransactionDate
+
+	column TransactionTime
+		dataType: dateTime
+		formatString: Long Time
+		summarizeBy: none
+		sourceColumn: TransactionTime
+
+	column TimeKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: TimeKey
+
+	column StoreID
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: StoreID
+
+	column ProductID
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: ProductID
+
+	column TransactionQty
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: TransactionQty
+
+	column UnitPrice
+		dataType: decimal
+		formatString: \$#,0.00
+		summarizeBy: average
+		sourceColumn: UnitPrice
+
+	column Revenue
+		dataType: decimal
+		formatString: \$#,0.00
+		summarizeBy: sum
+		sourceColumn: Revenue
+
+	partition FactSales = m
+		mode: import
+		source =
+			let
+			    Source = RawTransactions,
+			    SelectedColumns = Table.SelectColumns(Source, {
+			        "TransactionID",
+			        "TransactionDate",
+			        "TransactionTime",
+			        "TimeKey",
+			        "StoreID",
+			        "ProductID",
+			        "TransactionQty",
+			        "UnitPrice",
+			        "Revenue"
+			    }),
+			    SortedRows = Table.Sort(SelectedColumns, {{"TransactionID", Order.Ascending}})
+			in
+			    SortedRows
