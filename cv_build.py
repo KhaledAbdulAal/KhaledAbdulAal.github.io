@@ -72,6 +72,12 @@ EXPERIENCE = [
     ]),
 ]
 
+TRAINING = [
+    ("Trainee, Accumed", "October 2026 - December 2026", [
+        "Two-month training placement at Accumed.",
+    ]),
+]
+
 SITE_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/"
              "Excel/NileTech%20Retail%202024-2025%20%E2%80%94%20Commercial%20Profitability%20%26%20"
              "Operations%20Control%20Tower")
@@ -242,6 +248,18 @@ def build():
         t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0),
                                ("RIGHTPADDING", (0, 0), (-1, -1), 0),
                                ("TOPPADDING", (0, 0), (-1, -1), 3.0 if i else 0.0),
+                               ("BOTTOMPADDING", (0, 0), (-1, -1), 0.9),
+                               ("VALIGN", (0, 0), (-1, -1), "TOP")]))
+        story.append(t)
+        story += bullets(items)
+
+    story += section("Training")
+    for i, (title, dates, items) in enumerate(TRAINING):
+        t = Table([[Paragraph(title, JOB), Paragraph(dates, DATE)]],
+                  colWidths=[CONTENT_W * 0.75, CONTENT_W * 0.25])
+        t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0),
+                               ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+                               ("TOPPADDING", (0, 0), (-1, -1), 0.0),
                                ("BOTTOMPADDING", (0, 0), (-1, -1), 0.9),
                                ("VALIGN", (0, 0), (-1, -1), "TOP")]))
         story.append(t)
