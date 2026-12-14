@@ -1,0 +1,43 @@
+table DimProduct
+	lineageTag: fe886811-05a8-4bfe-9089-dd0be522dea8
+
+	column ProductID
+		dataType: int64
+		isKey
+		isHidden
+		summarizeBy: none
+		sourceColumn: ProductID
+
+	column ProductCategory
+		dataType: string
+		summarizeBy: none
+		sourceColumn: ProductCategory
+
+	column ProductType
+		dataType: string
+		summarizeBy: none
+		sourceColumn: ProductType
+
+	column ProductDetail
+		dataType: string
+		summarizeBy: none
+		sourceColumn: ProductDetail
+
+	hierarchy 'Product Hierarchy'
+		level 'Product Category'
+			column: ProductCategory
+		level 'Product Type'
+			column: ProductType
+		level 'Product Detail'
+			column: ProductDetail
+
+	partition DimProduct = m
+		mode: import
+		source =
+			let
+			    Source = RawTransactions,
+			    SelectedColumns = Table.SelectColumns(Source, {"ProductID", "ProductCategory", "ProductType", "ProductDetail"}),
+			    DistinctProducts = Table.Distinct(SelectedColumns, {"ProductID"}),
+			    SortedProducts = Table.Sort(DistinctProducts, {{"ProductID", Order.Ascending}})
+			in
+			    SortedProducts
