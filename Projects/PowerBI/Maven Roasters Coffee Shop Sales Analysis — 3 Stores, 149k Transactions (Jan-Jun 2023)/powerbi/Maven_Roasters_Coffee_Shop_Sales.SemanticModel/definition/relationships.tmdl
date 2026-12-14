@@ -1,0 +1,15 @@
+relationship e742eb6c-389e-4d0b-9ea9-40037e441da8
+	fromColumn: FactSales.TransactionDate
+	toColumn: DimDate.Date
+
+relationship de862b0c-7f39-4fe7-ba47-f3aabc34f4b8
+	fromColumn: FactSales.TimeKey
+	toColumn: DimTime.TimeKey
+
+relationship 4195ad0c-1b8f-4f55-aadf-ce072f50b878
+	fromColumn: FactSales.ProductID
+	toColumn: DimProduct.ProductID
+
+relationship 4ded4a2e-60dd-4ca0-b5ac-589b05aad5e3
+	fromColumn: FactSales.StoreID
+	toColumn: DimStore.StoreID
