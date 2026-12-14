@@ -1,0 +1,2811 @@
+{
+  "generated_at": "2026-12-14T13:12:29.526905",
+  "data_quality_audit": {
+    "raw_rows": 149116,
+    "cleaned_rows": 149116,
+    "rows_deleted": 0,
+    "null_counts": {
+      "transaction_id": 0,
+      "transaction_date": 0,
+      "transaction_time": 0,
+      "transaction_qty": 0,
+      "store_id": 0,
+      "store_location": 0,
+      "product_id": 0,
+      "unit_price": 0,
+      "product_category": 0,
+      "product_type": 0,
+      "product_detail": 0
+    },
+    "empty_string_counts": {
+      "transaction_id": 0,
+      "transaction_date": 0,
+      "transaction_time": 0,
+      "transaction_qty": 0,
+      "store_id": 0,
+      "store_location": 0,
+      "product_id": 0,
+      "unit_price": 0,
+      "product_category": 0,
+      "product_type": 0,
+      "product_detail": 0
+    },
+    "duplicate_full_rows": 0,
+    "duplicate_transaction_ids": 0,
+    "transaction_id_min": 1,
+    "transaction_id_max": 149456,
+    "missing_transaction_id_count": 340,
+    "missing_transaction_id_sample": [
+      3252,
+      3253,
+      3254,
+      3255,
+      3256,
+      3257,
+      3258,
+      3259,
+      3260,
+      3261,
+      3262,
+      3263,
+      3264,
+      3265,
+      3266,
+      3267,
+      3268,
+      3269,
+      3270,
+      3271
+    ],
+    "whitespace_trimmed_counts": {
+      "store_location": 0,
+      "product_category": 0,
+      "product_type": 0,
+      "product_detail": 1952
+    },
+    "multi_price_product_count": 15,
+    "multi_price_products": [
+      {
+        "ProductID": 9,
+        "ProductDetail": "Organic Decaf Blend",
+        "ProductCategory": "Coffee beans",
+        "PriceVariants": [
+          {
+            "UnitPrice": 12.0,
+            "Transactions": 7,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-07",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 22.5,
+            "Transactions": 177,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-08",
+            "MaxDate": "2023-06-26"
+          },
+          {
+            "UnitPrice": 23.0,
+            "Transactions": 5,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-30",
+            "MaxDate": "2023-06-07"
+          },
+          {
+            "UnitPrice": 28.0,
+            "Transactions": 17,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-07",
+            "MaxDate": "2023-06-07"
+          }
+        ]
+      },
+      {
+        "ProductID": 69,
+        "ProductDetail": "Hazelnut Biscotti",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 3.25,
+            "Transactions": 1988,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 4.06,
+            "Transactions": 21,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "ProductID": 70,
+        "ProductDetail": "Cranberry Scone",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 3.25,
+            "Transactions": 2053,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 4.06,
+            "Transactions": 24,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "ProductID": 71,
+        "ProductDetail": "Chocolate Croissant",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 3.75,
+            "Transactions": 3059,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 4.69,
+            "Transactions": 17,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "ProductID": 72,
+        "ProductDetail": "Ginger Scone",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 2.65,
+            "Transactions": 284,
+            "Stores": [
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-20",
+            "MaxDate": "2023-06-29"
+          },
+          {
+            "UnitPrice": 3.25,
+            "Transactions": 2019,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 4.06,
+            "Transactions": 21,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "ProductID": 73,
+        "ProductDetail": "Almond Croissant",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 3.75,
+            "Transactions": 1901,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 4.69,
+            "Transactions": 2,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-05-09",
+            "MaxDate": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "ProductID": 74,
+        "ProductDetail": "Ginger Biscotti",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 3.5,
+            "Transactions": 1799,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 4.38,
+            "Transactions": 12,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-30"
+          }
+        ]
+      },
+      {
+        "ProductID": 75,
+        "ProductDetail": "Croissant",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 3.5,
+            "Transactions": 1907,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 4.38,
+            "Transactions": 26,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "ProductID": 76,
+        "ProductDetail": "Chocolate Chip Biscotti",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 3.5,
+            "Transactions": 1874,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 4.38,
+            "Transactions": 17,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "ProductID": 78,
+        "ProductDetail": "Scottish Cream Scone",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 4.5,
+            "Transactions": 1937,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 5.63,
+            "Transactions": 15,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "ProductID": 79,
+        "ProductDetail": "Jumbo Savory Scone",
+        "ProductCategory": "Bakery",
+        "PriceVariants": [
+          {
+            "UnitPrice": 3.75,
+            "Transactions": 1985,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 4.69,
+            "Transactions": 23,
+            "Stores": [
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "ProductID": 81,
+        "ProductDetail": "I Need My Bean! T-shirt",
+        "ProductCategory": "Branded",
+        "PriceVariants": [
+          {
+            "UnitPrice": 23.0,
+            "Transactions": 5,
+            "Stores": [
+              "Astoria"
+            ],
+            "MinDate": "2023-03-14",
+            "MaxDate": "2023-06-21"
+          },
+          {
+            "UnitPrice": 28.0,
+            "Transactions": 216,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-09",
+            "MaxDate": "2023-06-27"
+          }
+        ]
+      },
+      {
+        "ProductID": 82,
+        "ProductDetail": "I Need My Bean! Diner mug",
+        "ProductCategory": "Branded",
+        "PriceVariants": [
+          {
+            "UnitPrice": 12.0,
+            "Transactions": 217,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-10",
+            "MaxDate": "2023-06-27"
+          },
+          {
+            "UnitPrice": 23.0,
+            "Transactions": 5,
+            "Stores": [
+              "Astoria"
+            ],
+            "MinDate": "2023-01-21",
+            "MaxDate": "2023-06-21"
+          }
+        ]
+      },
+      {
+        "ProductID": 83,
+        "ProductDetail": "I Need My Bean! Latte cup",
+        "ProductCategory": "Branded",
+        "PriceVariants": [
+          {
+            "UnitPrice": 14.0,
+            "Transactions": 293,
+            "Stores": [
+              "Astoria",
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-08",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 23.0,
+            "Transactions": 11,
+            "Stores": [
+              "Astoria"
+            ],
+            "MinDate": "2023-01-14",
+            "MaxDate": "2023-06-21"
+          }
+        ]
+      },
+      {
+        "ProductID": 87,
+        "ProductDetail": "Ouro Brasileiro shot",
+        "ProductCategory": "Coffee",
+        "PriceVariants": [
+          {
+            "UnitPrice": 2.1,
+            "Transactions": 750,
+            "Stores": [
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-15",
+            "MaxDate": "2023-06-30"
+          },
+          {
+            "UnitPrice": 3.0,
+            "Transactions": 1472,
+            "Stores": [
+              "Hell's Kitchen",
+              "Lower Manhattan"
+            ],
+            "MinDate": "2023-01-01",
+            "MaxDate": "2023-06-30"
+          }
+        ]
+      }
+    ],
+    "outliers_revenue_gte_50_count": 15,
+    "outliers_revenue_gte_50": [
+      {
+        "TransactionID": 9340,
+        "TransactionDate": "2023-01-17",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 9395,
+        "TransactionDate": "2023-01-17",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 68976,
+        "TransactionDate": "2023-04-17",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 69151,
+        "TransactionDate": "2023-04-17",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 98233,
+        "TransactionDate": "2023-05-17",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 98529,
+        "TransactionDate": "2023-05-17",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 133523,
+        "TransactionDate": "2023-06-17",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 133674,
+        "TransactionDate": "2023-06-17",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 133744,
+        "TransactionDate": "2023-06-17",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 149043,
+        "TransactionDate": "2023-06-30",
+        "StoreLocation": "Hell's Kitchen",
+        "ProductCategory": "Coffee beans",
+        "ProductDetail": "Civet Cat",
+        "TransactionQty": 8,
+        "UnitPrice": 45.0,
+        "Revenue": 360.0
+      },
+      {
+        "TransactionID": 39283,
+        "TransactionDate": "2023-03-09",
+        "StoreLocation": "Lower Manhattan",
+        "ProductCategory": "Branded",
+        "ProductDetail": "I Need My Bean! Diner mug",
+        "TransactionQty": 6,
+        "UnitPrice": 12.0,
+        "Revenue": 72.0
+      },
+      {
+        "TransactionID": 61792,
+        "TransactionDate": "2023-04-09",
+        "StoreLocation": "Lower Manhattan",
+        "ProductCategory": "Branded",
+        "ProductDetail": "I Need My Bean! Diner mug",
+        "TransactionQty": 6,
+        "UnitPrice": 12.0,
+        "Revenue": 72.0
+      },
+      {
+        "TransactionID": 123523,
+        "TransactionDate": "2023-06-09",
+        "StoreLocation": "Lower Manhattan",
+        "ProductCategory": "Branded",
+        "ProductDetail": "I Need My Bean! Diner mug",
+        "TransactionQty": 6,
+        "UnitPrice": 12.0,
+        "Revenue": 72.0
+      },
+      {
+        "TransactionID": 16520,
+        "TransactionDate": "2023-01-30",
+        "StoreLocation": "Lower Manhattan",
+        "ProductCategory": "Branded",
+        "ProductDetail": "I Need My Bean! Latte cup",
+        "TransactionQty": 4,
+        "UnitPrice": 14.0,
+        "Revenue": 56.0
+      },
+      {
+        "TransactionID": 123490,
+        "TransactionDate": "2023-06-09",
+        "StoreLocation": "Lower Manhattan",
+        "ProductCategory": "Branded",
+        "ProductDetail": "I Need My Bean! Latte cup",
+        "TransactionQty": 4,
+        "UnitPrice": 14.0,
+        "Revenue": 56.0
+      }
+    ],
+    "spelling_variants": [
+      {
+        "pattern": "Jamacian",
+        "values": [
+          "Jamacian Coffee River"
+        ]
+      },
+      {
+        "pattern": "Columbian",
+        "values": [
+          "Columbian Medium Roast",
+          "Columbian Medium Roast Lg",
+          "Columbian Medium Roast Rg",
+          "Columbian Medium Roast Sm"
+        ]
+      }
+    ],
+    "date_min": "2023-01-01",
+    "date_max": "2023-06-30",
+    "total_calendar_days": 181,
+    "unique_skus": 80,
+    "unique_stores": 3
+  },
+  "core_kpis": {
+    "total_revenue": 698812.33,
+    "total_transactions": 149116,
+    "total_quantity_sold": 214470,
+    "average_transaction_value": 4.686367,
+    "average_items_per_transaction": 1.438276,
+    "average_selling_price": 3.258322,
+    "active_days": 181,
+    "average_daily_revenue": 3860.84,
+    "average_daily_transactions": 823.85
+  },
+  "six_month_revenue_growth_pct": 103.83,
+  "monthly": [
+    {
+      "MonthNumber": 1,
+      "MonthName": "January",
+      "MonthShort": "Jan",
+      "YearMonth": "2023-01",
+      "Revenue": 81677.74,
+      "Transactions": 17314,
+      "Quantity": 24870,
+      "Days": 31,
+      "DailyAvgRevenue": 2634.77,
+      "DailyAvgTransactions": 558.52,
+      "PrevMonthRevenue": null,
+      "MoMRevenueChange": null,
+      "MoMRevenueGrowthPct": null,
+      "PrevMonthTransactions": null,
+      "MoMTransactionsGrowthPct": null,
+      "RunningTotalRevenue": 81677.74,
+      "ATV": 4.72
+    },
+    {
+      "MonthNumber": 2,
+      "MonthName": "February",
+      "MonthShort": "Feb",
+      "YearMonth": "2023-02",
+      "Revenue": 76145.19,
+      "Transactions": 16359,
+      "Quantity": 23550,
+      "Days": 28,
+      "DailyAvgRevenue": 2719.47,
+      "DailyAvgTransactions": 584.25,
+      "PrevMonthRevenue": 81677.74,
+      "MoMRevenueChange": -5532.55,
+      "MoMRevenueGrowthPct": -6.77,
+      "PrevMonthTransactions": 17314.0,
+      "MoMTransactionsGrowthPct": -5.52,
+      "RunningTotalRevenue": 157822.93,
+      "ATV": 4.65
+    },
+    {
+      "MonthNumber": 3,
+      "MonthName": "March",
+      "MonthShort": "Mar",
+      "YearMonth": "2023-03",
+      "Revenue": 98834.68,
+      "Transactions": 21229,
+      "Quantity": 30406,
+      "Days": 31,
+      "DailyAvgRevenue": 3188.22,
+      "DailyAvgTransactions": 684.81,
+      "PrevMonthRevenue": 76145.19,
+      "MoMRevenueChange": 22689.49,
+      "MoMRevenueGrowthPct": 29.8,
+      "PrevMonthTransactions": 16359.0,
+      "MoMTransactionsGrowthPct": 29.77,
+      "RunningTotalRevenue": 256657.61,
+      "ATV": 4.66
+    },
+    {
+      "MonthNumber": 4,
+      "MonthName": "April",
+      "MonthShort": "Apr",
+      "YearMonth": "2023-04",
+      "Revenue": 118941.08,
+      "Transactions": 25335,
+      "Quantity": 36469,
+      "Days": 30,
+      "DailyAvgRevenue": 3964.7,
+      "DailyAvgTransactions": 844.5,
+      "PrevMonthRevenue": 98834.68,
+      "MoMRevenueChange": 20106.4,
+      "MoMRevenueGrowthPct": 20.34,
+      "PrevMonthTransactions": 21229.0,
+      "MoMTransactionsGrowthPct": 19.34,
+      "RunningTotalRevenue": 375598.69,
+      "ATV": 4.69
+    },
+    {
+      "MonthNumber": 5,
+      "MonthName": "May",
+      "MonthShort": "May",
+      "YearMonth": "2023-05",
+      "Revenue": 156727.76,
+      "Transactions": 33527,
+      "Quantity": 48233,
+      "Days": 31,
+      "DailyAvgRevenue": 5055.73,
+      "DailyAvgTransactions": 1081.52,
+      "PrevMonthRevenue": 118941.08,
+      "MoMRevenueChange": 37786.68,
+      "MoMRevenueGrowthPct": 31.77,
+      "PrevMonthTransactions": 25335.0,
+      "MoMTransactionsGrowthPct": 32.33,
+      "RunningTotalRevenue": 532326.45,
+      "ATV": 4.67
+    },
+    {
+      "MonthNumber": 6,
+      "MonthName": "June",
+      "MonthShort": "Jun",
+      "YearMonth": "2023-06",
+      "Revenue": 166485.88,
+      "Transactions": 35352,
+      "Quantity": 50942,
+      "Days": 30,
+      "DailyAvgRevenue": 5549.53,
+      "DailyAvgTransactions": 1178.4,
+      "PrevMonthRevenue": 156727.76,
+      "MoMRevenueChange": 9758.12,
+      "MoMRevenueGrowthPct": 6.23,
+      "PrevMonthTransactions": 33527.0,
+      "MoMTransactionsGrowthPct": 5.44,
+      "RunningTotalRevenue": 698812.33,
+      "ATV": 4.71
+    }
+  ],
+  "day_of_week": [
+    {
+      "DayNumber": 1,
+      "DayName": "Monday",
+      "DayShort": "Mon",
+      "WeekdayWeekend": "Weekday",
+      "Revenue": 101677.28,
+      "Transactions": 21643,
+      "Quantity": 31231,
+      "Days": 26,
+      "DailyAvgRevenue": 3910.66,
+      "DailyAvgTransactions": 832.42,
+      "ATV": 4.7
+    },
+    {
+      "DayNumber": 2,
+      "DayName": "Tuesday",
+      "DayShort": "Tue",
+      "WeekdayWeekend": "Weekday",
+      "Revenue": 99455.94,
+      "Transactions": 21202,
+      "Quantity": 30449,
+      "Days": 26,
+      "DailyAvgRevenue": 3825.23,
+      "DailyAvgTransactions": 815.46,
+      "ATV": 4.69
+    },
+    {
+      "DayNumber": 3,
+      "DayName": "Wednesday",
+      "DayShort": "Wed",
+      "WeekdayWeekend": "Weekday",
+      "Revenue": 100313.54,
+      "Transactions": 21310,
+      "Quantity": 30625,
+      "Days": 26,
+      "DailyAvgRevenue": 3858.21,
+      "DailyAvgTransactions": 819.62,
+      "ATV": 4.71
+    },
+    {
+      "DayNumber": 4,
+      "DayName": "Thursday",
+      "DayShort": "Thu",
+      "WeekdayWeekend": "Weekday",
+      "Revenue": 100767.78,
+      "Transactions": 21654,
+      "Quantity": 31162,
+      "Days": 26,
+      "DailyAvgRevenue": 3875.68,
+      "DailyAvgTransactions": 832.85,
+      "ATV": 4.65
+    },
+    {
+      "DayNumber": 5,
+      "DayName": "Friday",
+      "DayShort": "Fri",
+      "WeekdayWeekend": "Weekday",
+      "Revenue": 101373.0,
+      "Transactions": 21701,
+      "Quantity": 31207,
+      "Days": 26,
+      "DailyAvgRevenue": 3898.96,
+      "DailyAvgTransactions": 834.65,
+      "ATV": 4.67
+    },
+    {
+      "DayNumber": 6,
+      "DayName": "Saturday",
+      "DayShort": "Sat",
+      "WeekdayWeekend": "Weekend",
+      "Revenue": 96894.48,
+      "Transactions": 20510,
+      "Quantity": 29614,
+      "Days": 25,
+      "DailyAvgRevenue": 3875.78,
+      "DailyAvgTransactions": 820.4,
+      "ATV": 4.72
+    },
+    {
+      "DayNumber": 7,
+      "DayName": "Sunday",
+      "DayShort": "Sun",
+      "WeekdayWeekend": "Weekend",
+      "Revenue": 98330.31,
+      "Transactions": 21096,
+      "Quantity": 30182,
+      "Days": 26,
+      "DailyAvgRevenue": 3781.94,
+      "DailyAvgTransactions": 811.38,
+      "ATV": 4.66
+    }
+  ],
+  "weekday_vs_weekend": [
+    {
+      "WeekdayWeekend": "Weekday",
+      "Revenue": 503587.54,
+      "Transactions": 107510,
+      "Quantity": 154674,
+      "Days": 130,
+      "RevenueSharePct": 72.06,
+      "DailyAvgRevenue": 3873.75,
+      "DailyAvgTransactions": 827.0,
+      "ATV": 4.68
+    },
+    {
+      "WeekdayWeekend": "Weekend",
+      "Revenue": 195224.79,
+      "Transactions": 41606,
+      "Quantity": 59796,
+      "Days": 51,
+      "RevenueSharePct": 27.94,
+      "DailyAvgRevenue": 3827.94,
+      "DailyAvgTransactions": 815.8,
+      "ATV": 4.69
+    }
+  ],
+  "weekday_vs_weekend_hourly": [
+    {
+      "Hour": 6,
+      "Weekday": 15665.69,
+      "Weekend": 6234.58,
+      "WeekdayPerDay": 120.51,
+      "WeekendPerDay": 122.25
+    },
+    {
+      "Hour": 7,
+      "Weekday": 45859.36,
+      "Weekend": 17667.11,
+      "WeekdayPerDay": 352.76,
+      "WeekendPerDay": 346.41
+    },
+    {
+      "Hour": 8,
+      "Weekday": 59713.47,
+      "Weekend": 22986.4,
+      "WeekdayPerDay": 459.33,
+      "WeekendPerDay": 450.71
+    },
+    {
+      "Hour": 9,
+      "Weekday": 61446.93,
+      "Weekend": 23722.6,
+      "WeekdayPerDay": 472.67,
+      "WeekendPerDay": 465.15
+    },
+    {
+      "Hour": 10,
+      "Weekday": 63554.16,
+      "Weekend": 25119.23,
+      "WeekdayPerDay": 488.88,
+      "WeekendPerDay": 492.53
+    },
+    {
+      "Hour": 11,
+      "Weekday": 33838.74,
+      "Weekend": 12480.4,
+      "WeekdayPerDay": 260.3,
+      "WeekendPerDay": 244.71
+    },
+    {
+      "Hour": 12,
+      "Weekday": 28612.05,
+      "Weekend": 11580.74,
+      "WeekdayPerDay": 220.09,
+      "WeekendPerDay": 227.07
+    },
+    {
+      "Hour": 13,
+      "Weekday": 28909.82,
+      "Weekend": 11457.63,
+      "WeekdayPerDay": 222.38,
+      "WeekendPerDay": 224.66
+    },
+    {
+      "Hour": 14,
+      "Weekday": 29912.23,
+      "Weekend": 11392.51,
+      "WeekdayPerDay": 230.09,
+      "WeekendPerDay": 223.38
+    },
+    {
+      "Hour": 15,
+      "Weekday": 30171.85,
+      "Weekend": 11561.25,
+      "WeekdayPerDay": 232.09,
+      "WeekendPerDay": 226.69
+    },
+    {
+      "Hour": 16,
+      "Weekday": 29568.56,
+      "Weekend": 11554.19,
+      "WeekdayPerDay": 227.45,
+      "WeekendPerDay": 226.55
+    },
+    {
+      "Hour": 17,
+      "Weekday": 28901.22,
+      "Weekend": 11233.09,
+      "WeekdayPerDay": 222.32,
+      "WeekendPerDay": 220.26
+    },
+    {
+      "Hour": 18,
+      "Weekday": 24851.32,
+      "Weekend": 9434.88,
+      "WeekdayPerDay": 191.16,
+      "WeekendPerDay": 185.0
+    },
+    {
+      "Hour": 19,
+      "Weekday": 20469.01,
+      "Weekend": 7977.67,
+      "WeekdayPerDay": 157.45,
+      "WeekendPerDay": 156.42
+    },
+    {
+      "Hour": 20,
+      "Weekday": 2113.13,
+      "Weekend": 822.51,
+      "WeekdayPerDay": 16.25,
+      "WeekendPerDay": 16.13
+    }
+  ],
+  "hourly": [
+    {
+      "Hour": 6,
+      "HourLabel": "06:00 AM",
+      "Hour24Label": "06:00",
+      "TimePeriod": "Morning",
+      "Revenue": 21900.27,
+      "Transactions": 4594,
+      "Quantity": 6865,
+      "RevenueSharePct": 3.13,
+      "TransactionSharePct": 3.08,
+      "ATV": 4.77
+    },
+    {
+      "Hour": 7,
+      "HourLabel": "07:00 AM",
+      "Hour24Label": "07:00",
+      "TimePeriod": "Morning",
+      "Revenue": 63526.47,
+      "Transactions": 13428,
+      "Quantity": 19449,
+      "RevenueSharePct": 9.09,
+      "TransactionSharePct": 9.01,
+      "ATV": 4.73
+    },
+    {
+      "Hour": 8,
+      "HourLabel": "08:00 AM",
+      "Hour24Label": "08:00",
+      "TimePeriod": "Morning",
+      "Revenue": 82699.87,
+      "Transactions": 17654,
+      "Quantity": 25197,
+      "RevenueSharePct": 11.83,
+      "TransactionSharePct": 11.84,
+      "ATV": 4.68
+    },
+    {
+      "Hour": 9,
+      "HourLabel": "09:00 AM",
+      "Hour24Label": "09:00",
+      "TimePeriod": "Morning",
+      "Revenue": 85169.53,
+      "Transactions": 17764,
+      "Quantity": 25370,
+      "RevenueSharePct": 12.19,
+      "TransactionSharePct": 11.91,
+      "ATV": 4.79
+    },
+    {
+      "Hour": 10,
+      "HourLabel": "10:00 AM",
+      "Hour24Label": "10:00",
+      "TimePeriod": "Morning",
+      "Revenue": 88673.39,
+      "Transactions": 18545,
+      "Quantity": 26713,
+      "RevenueSharePct": 12.69,
+      "TransactionSharePct": 12.44,
+      "ATV": 4.78
+    },
+    {
+      "Hour": 11,
+      "HourLabel": "11:00 AM",
+      "Hour24Label": "11:00",
+      "TimePeriod": "Morning",
+      "Revenue": 46319.14,
+      "Transactions": 9766,
+      "Quantity": 14035,
+      "RevenueSharePct": 6.63,
+      "TransactionSharePct": 6.55,
+      "ATV": 4.74
+    },
+    {
+      "Hour": 12,
+      "HourLabel": "12:00 PM",
+      "Hour24Label": "12:00",
+      "TimePeriod": "Afternoon",
+      "Revenue": 40192.79,
+      "Transactions": 8708,
+      "Quantity": 12690,
+      "RevenueSharePct": 5.75,
+      "TransactionSharePct": 5.84,
+      "ATV": 4.62
+    },
+    {
+      "Hour": 13,
+      "HourLabel": "01:00 PM",
+      "Hour24Label": "13:00",
+      "TimePeriod": "Afternoon",
+      "Revenue": 40367.45,
+      "Transactions": 8714,
+      "Quantity": 12439,
+      "RevenueSharePct": 5.78,
+      "TransactionSharePct": 5.84,
+      "ATV": 4.63
+    },
+    {
+      "Hour": 14,
+      "HourLabel": "02:00 PM",
+      "Hour24Label": "14:00",
+      "TimePeriod": "Afternoon",
+      "Revenue": 41304.74,
+      "Transactions": 8933,
+      "Quantity": 12907,
+      "RevenueSharePct": 5.91,
+      "TransactionSharePct": 5.99,
+      "ATV": 4.62
+    },
+    {
+      "Hour": 15,
+      "HourLabel": "03:00 PM",
+      "Hour24Label": "15:00",
+      "TimePeriod": "Afternoon",
+      "Revenue": 41733.1,
+      "Transactions": 8979,
+      "Quantity": 12923,
+      "RevenueSharePct": 5.97,
+      "TransactionSharePct": 6.02,
+      "ATV": 4.65
+    },
+    {
+      "Hour": 16,
+      "HourLabel": "04:00 PM",
+      "Hour24Label": "16:00",
+      "TimePeriod": "Afternoon",
+      "Revenue": 41122.75,
+      "Transactions": 9093,
+      "Quantity": 12881,
+      "RevenueSharePct": 5.88,
+      "TransactionSharePct": 6.1,
+      "ATV": 4.52
+    },
+    {
+      "Hour": 17,
+      "HourLabel": "05:00 PM",
+      "Hour24Label": "17:00",
+      "TimePeriod": "Evening",
+      "Revenue": 40134.31,
+      "Transactions": 8745,
+      "Quantity": 12700,
+      "RevenueSharePct": 5.74,
+      "TransactionSharePct": 5.86,
+      "ATV": 4.59
+    },
+    {
+      "Hour": 18,
+      "HourLabel": "06:00 PM",
+      "Hour24Label": "18:00",
+      "TimePeriod": "Evening",
+      "Revenue": 34286.2,
+      "Transactions": 7498,
+      "Quantity": 10826,
+      "RevenueSharePct": 4.91,
+      "TransactionSharePct": 5.03,
+      "ATV": 4.57
+    },
+    {
+      "Hour": 19,
+      "HourLabel": "07:00 PM",
+      "Hour24Label": "19:00",
+      "TimePeriod": "Evening",
+      "Revenue": 28446.68,
+      "Transactions": 6092,
+      "Quantity": 8595,
+      "RevenueSharePct": 4.07,
+      "TransactionSharePct": 4.09,
+      "ATV": 4.67
+    },
+    {
+      "Hour": 20,
+      "HourLabel": "08:00 PM",
+      "Hour24Label": "20:00",
+      "TimePeriod": "Evening",
+      "Revenue": 2935.64,
+      "Transactions": 603,
+      "Quantity": 880,
+      "RevenueSharePct": 0.42,
+      "TransactionSharePct": 0.4,
+      "ATV": 4.87
+    }
+  ],
+  "time_period": [
+    {
+      "TimePeriodSort": 2,
+      "TimePeriod": "Morning",
+      "Revenue": 388288.67,
+      "Transactions": 81751,
+      "Quantity": 117629,
+      "RevenueSharePct": 55.56,
+      "TransactionSharePct": 54.82,
+      "ATV": 4.75
+    },
+    {
+      "TimePeriodSort": 3,
+      "TimePeriod": "Afternoon",
+      "Revenue": 204720.83,
+      "Transactions": 44427,
+      "Quantity": 63840,
+      "RevenueSharePct": 29.3,
+      "TransactionSharePct": 29.79,
+      "ATV": 4.61
+    },
+    {
+      "TimePeriodSort": 4,
+      "TimePeriod": "Evening",
+      "Revenue": 105802.83,
+      "Transactions": 22938,
+      "Quantity": 33001,
+      "RevenueSharePct": 15.14,
+      "TransactionSharePct": 15.38,
+      "ATV": 4.61
+    }
+  ],
+  "day_hour_revenue_matrix": {
+    "1": {
+      "6": 3098.58,
+      "7": 9516.52,
+      "8": 11604.69,
+      "9": 11898.33,
+      "10": 12427.25,
+      "11": 7179.09,
+      "12": 6139.64,
+      "13": 5771.26,
+      "14": 6463.31,
+      "15": 6159.49,
+      "16": 6139.96,
+      "17": 5927.35,
+      "18": 5006.19,
+      "19": 4015.22,
+      "20": 330.4
+    },
+    "2": {
+      "6": 2320.25,
+      "7": 8841.71,
+      "8": 12950.19,
+      "9": 13588.47,
+      "10": 13497.68,
+      "11": 5877.41,
+      "12": 5172.64,
+      "13": 5443.46,
+      "14": 5621.56,
+      "15": 5852.24,
+      "16": 5723.78,
+      "17": 5609.85,
+      "18": 4304.36,
+      "19": 3967.94,
+      "20": 684.4
+    },
+    "3": {
+      "6": 3396.23,
+      "7": 8905.86,
+      "8": 11991.45,
+      "9": 12246.4,
+      "10": 12382.48,
+      "11": 7055.85,
+      "12": 5540.35,
+      "13": 6223.15,
+      "14": 5872.42,
+      "15": 5974.31,
+      "16": 5649.76,
+      "17": 5649.55,
+      "18": 5166.35,
+      "19": 3828.55,
+      "20": 430.83
+    },
+    "4": {
+      "6": 3464.9,
+      "7": 9209.23,
+      "8": 11420.49,
+      "9": 10963.73,
+      "10": 12091.09,
+      "11": 6898.55,
+      "12": 6073.93,
+      "13": 5972.46,
+      "14": 6114.61,
+      "15": 6087.68,
+      "16": 6400.13,
+      "17": 6027.33,
+      "18": 5234.58,
+      "19": 4529.1,
+      "20": 279.97
+    },
+    "5": {
+      "6": 3385.73,
+      "7": 9386.04,
+      "8": 11746.65,
+      "9": 12750.0,
+      "10": 13155.66,
+      "11": 6827.84,
+      "12": 5685.49,
+      "13": 5499.49,
+      "14": 5840.33,
+      "15": 6098.13,
+      "16": 5654.93,
+      "17": 5687.14,
+      "18": 5139.84,
+      "19": 4128.2,
+      "20": 387.53
+    },
+    "6": {
+      "6": 2913.85,
+      "7": 8775.02,
+      "8": 11370.86,
+      "9": 11333.85,
+      "10": 12736.48,
+      "11": 6361.41,
+      "12": 5957.75,
+      "13": 5549.45,
+      "14": 5626.89,
+      "15": 5946.5,
+      "16": 5825.73,
+      "17": 5444.7,
+      "18": 4642.4,
+      "19": 3970.96,
+      "20": 438.63
+    },
+    "7": {
+      "6": 3320.73,
+      "7": 8892.09,
+      "8": 11615.54,
+      "9": 12388.75,
+      "10": 12382.75,
+      "11": 6118.99,
+      "12": 5622.99,
+      "13": 5908.18,
+      "14": 5765.62,
+      "15": 5614.75,
+      "16": 5728.46,
+      "17": 5788.39,
+      "18": 4792.48,
+      "19": 4006.71,
+      "20": 383.88
+    }
+  },
+  "day_hour_tx_matrix": {
+    "1": {
+      "6": 661,
+      "7": 1992,
+      "8": 2482,
+      "9": 2494,
+      "10": 2612,
+      "11": 1478,
+      "12": 1308,
+      "13": 1267,
+      "14": 1376,
+      "15": 1319,
+      "16": 1355,
+      "17": 1302,
+      "18": 1077,
+      "19": 846,
+      "20": 74
+    },
+    "2": {
+      "6": 489,
+      "7": 1846,
+      "8": 2783,
+      "9": 2753,
+      "10": 2846,
+      "11": 1301,
+      "12": 1126,
+      "13": 1152,
+      "14": 1224,
+      "15": 1254,
+      "16": 1227,
+      "17": 1232,
+      "18": 957,
+      "19": 872,
+      "20": 140
+    },
+    "3": {
+      "6": 698,
+      "7": 1873,
+      "8": 2540,
+      "9": 2527,
+      "10": 2596,
+      "11": 1468,
+      "12": 1226,
+      "13": 1311,
+      "14": 1257,
+      "15": 1270,
+      "16": 1272,
+      "17": 1235,
+      "18": 1118,
+      "19": 836,
+      "20": 83
+    },
+    "4": {
+      "6": 731,
+      "7": 1959,
+      "8": 2389,
+      "9": 2375,
+      "10": 2570,
+      "11": 1470,
+      "12": 1307,
+      "13": 1317,
+      "14": 1341,
+      "15": 1323,
+      "16": 1406,
+      "17": 1311,
+      "18": 1125,
+      "19": 970,
+      "20": 60
+    },
+    "5": {
+      "6": 707,
+      "7": 1989,
+      "8": 2544,
+      "9": 2707,
+      "10": 2761,
+      "11": 1405,
+      "12": 1231,
+      "13": 1199,
+      "14": 1265,
+      "15": 1295,
+      "16": 1257,
+      "17": 1226,
+      "18": 1149,
+      "19": 886,
+      "20": 80
+    },
+    "6": {
+      "6": 592,
+      "7": 1877,
+      "8": 2438,
+      "9": 2345,
+      "10": 2551,
+      "11": 1307,
+      "12": 1279,
+      "13": 1187,
+      "14": 1226,
+      "15": 1287,
+      "16": 1287,
+      "17": 1178,
+      "18": 1019,
+      "19": 846,
+      "20": 91
+    },
+    "7": {
+      "6": 716,
+      "7": 1892,
+      "8": 2478,
+      "9": 2563,
+      "10": 2609,
+      "11": 1337,
+      "12": 1231,
+      "13": 1281,
+      "14": 1244,
+      "15": 1231,
+      "16": 1289,
+      "17": 1261,
+      "18": 1053,
+      "19": 836,
+      "20": 75
+    }
+  },
+  "categories": [
+    {
+      "ProductCategory": "Coffee",
+      "Revenue": 269952.45,
+      "Transactions": 58416,
+      "Quantity": 89250,
+      "SKUCount": 21,
+      "RevenueSharePct": 38.63,
+      "QuantitySharePct": 41.61,
+      "ASP": 3.02,
+      "ATV": 4.62
+    },
+    {
+      "ProductCategory": "Tea",
+      "Revenue": 196405.95,
+      "Transactions": 45449,
+      "Quantity": 69737,
+      "SKUCount": 16,
+      "RevenueSharePct": 28.11,
+      "QuantitySharePct": 32.52,
+      "ASP": 2.82,
+      "ATV": 4.32
+    },
+    {
+      "ProductCategory": "Bakery",
+      "Revenue": 82315.64,
+      "Transactions": 22796,
+      "Quantity": 23214,
+      "SKUCount": 11,
+      "RevenueSharePct": 11.78,
+      "QuantitySharePct": 10.82,
+      "ASP": 3.55,
+      "ATV": 3.61
+    },
+    {
+      "ProductCategory": "Drinking Chocolate",
+      "Revenue": 72416.0,
+      "Transactions": 11468,
+      "Quantity": 17457,
+      "SKUCount": 4,
+      "RevenueSharePct": 10.36,
+      "QuantitySharePct": 8.14,
+      "ASP": 4.15,
+      "ATV": 6.31
+    },
+    {
+      "ProductCategory": "Coffee beans",
+      "Revenue": 40085.25,
+      "Transactions": 1753,
+      "Quantity": 1828,
+      "SKUCount": 10,
+      "RevenueSharePct": 5.74,
+      "QuantitySharePct": 0.85,
+      "ASP": 21.93,
+      "ATV": 22.87
+    },
+    {
+      "ProductCategory": "Branded",
+      "Revenue": 13607.0,
+      "Transactions": 747,
+      "Quantity": 776,
+      "SKUCount": 3,
+      "RevenueSharePct": 1.95,
+      "QuantitySharePct": 0.36,
+      "ASP": 17.53,
+      "ATV": 18.22
+    },
+    {
+      "ProductCategory": "Loose Tea",
+      "Revenue": 11213.6,
+      "Transactions": 1210,
+      "Quantity": 1210,
+      "SKUCount": 8,
+      "RevenueSharePct": 1.6,
+      "QuantitySharePct": 0.56,
+      "ASP": 9.27,
+      "ATV": 9.27
+    },
+    {
+      "ProductCategory": "Flavours",
+      "Revenue": 8408.8,
+      "Transactions": 6790,
+      "Quantity": 10511,
+      "SKUCount": 4,
+      "RevenueSharePct": 1.2,
+      "QuantitySharePct": 4.9,
+      "ASP": 0.8,
+      "ATV": 1.24
+    },
+    {
+      "ProductCategory": "Packaged Chocolate",
+      "Revenue": 4407.64,
+      "Transactions": 487,
+      "Quantity": 487,
+      "SKUCount": 3,
+      "RevenueSharePct": 0.63,
+      "QuantitySharePct": 0.23,
+      "ASP": 9.05,
+      "ATV": 9.05
+    }
+  ],
+  "product_types": [
+    {
+      "ProductCategory": "Coffee",
+      "ProductType": "Barista Espresso",
+      "Revenue": 91406.2,
+      "Transactions": 16403,
+      "Quantity": 24943,
+      "RevenueSharePct": 13.08,
+      "QuantitySharePct": 11.63,
+      "ASP": 3.66
+    },
+    {
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Chai tea",
+      "Revenue": 77081.95,
+      "Transactions": 17183,
+      "Quantity": 26250,
+      "RevenueSharePct": 11.03,
+      "QuantitySharePct": 12.24,
+      "ASP": 2.94
+    },
+    {
+      "ProductCategory": "Drinking Chocolate",
+      "ProductType": "Hot chocolate",
+      "Revenue": 72416.0,
+      "Transactions": 11468,
+      "Quantity": 17457,
+      "RevenueSharePct": 10.36,
+      "QuantitySharePct": 8.14,
+      "ASP": 4.15
+    },
+    {
+      "ProductCategory": "Coffee",
+      "ProductType": "Gourmet brewed coffee",
+      "Revenue": 70034.6,
+      "Transactions": 16912,
+      "Quantity": 25973,
+      "RevenueSharePct": 10.02,
+      "QuantitySharePct": 12.11,
+      "ASP": 2.7
+    },
+    {
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Black tea",
+      "Revenue": 47932.0,
+      "Transactions": 11350,
+      "Quantity": 17462,
+      "RevenueSharePct": 6.86,
+      "QuantitySharePct": 8.14,
+      "ASP": 2.74
+    },
+    {
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed herbal tea",
+      "Revenue": 47539.5,
+      "Transactions": 11245,
+      "Quantity": 17328,
+      "RevenueSharePct": 6.8,
+      "QuantitySharePct": 8.08,
+      "ASP": 2.74
+    },
+    {
+      "ProductCategory": "Coffee",
+      "ProductType": "Premium brewed coffee",
+      "Revenue": 38781.15,
+      "Transactions": 8135,
+      "Quantity": 12431,
+      "RevenueSharePct": 5.55,
+      "QuantitySharePct": 5.8,
+      "ASP": 3.12
+    },
+    {
+      "ProductCategory": "Coffee",
+      "ProductType": "Organic brewed coffee",
+      "Revenue": 37746.5,
+      "Transactions": 8489,
+      "Quantity": 13012,
+      "RevenueSharePct": 5.4,
+      "QuantitySharePct": 6.07,
+      "ASP": 2.9
+    },
+    {
+      "ProductCategory": "Bakery",
+      "ProductType": "Scone",
+      "Revenue": 36866.12,
+      "Transactions": 10173,
+      "Quantity": 10465,
+      "RevenueSharePct": 5.28,
+      "QuantitySharePct": 4.88,
+      "ASP": 3.52
+    },
+    {
+      "ProductCategory": "Coffee",
+      "ProductType": "Drip coffee",
+      "Revenue": 31984.0,
+      "Transactions": 8477,
+      "Quantity": 12891,
+      "RevenueSharePct": 4.58,
+      "QuantitySharePct": 6.01,
+      "ASP": 2.48
+    },
+    {
+      "ProductCategory": "Bakery",
+      "ProductType": "Pastry",
+      "Revenue": 25655.99,
+      "Transactions": 6912,
+      "Quantity": 6961,
+      "RevenueSharePct": 3.67,
+      "QuantitySharePct": 3.25,
+      "ASP": 3.69
+    },
+    {
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Green tea",
+      "Revenue": 23852.5,
+      "Transactions": 5671,
+      "Quantity": 8697,
+      "RevenueSharePct": 3.41,
+      "QuantitySharePct": 4.06,
+      "ASP": 2.74
+    },
+    {
+      "ProductCategory": "Bakery",
+      "ProductType": "Biscotti",
+      "Revenue": 19793.53,
+      "Transactions": 5711,
+      "Quantity": 5788,
+      "RevenueSharePct": 2.83,
+      "QuantitySharePct": 2.7,
+      "ASP": 3.42
+    },
+    {
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Premium Beans",
+      "Revenue": 14583.5,
+      "Transactions": 336,
+      "Quantity": 406,
+      "RevenueSharePct": 2.09,
+      "QuantitySharePct": 0.19,
+      "ASP": 35.92
+    },
+    {
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Organic Beans",
+      "Revenue": 8509.5,
+      "Transactions": 415,
+      "Quantity": 420,
+      "RevenueSharePct": 1.22,
+      "QuantitySharePct": 0.2,
+      "ASP": 20.26
+    },
+    {
+      "ProductCategory": "Branded",
+      "ProductType": "Housewares",
+      "Revenue": 7444.0,
+      "Transactions": 526,
+      "Quantity": 555,
+      "RevenueSharePct": 1.07,
+      "QuantitySharePct": 0.26,
+      "ASP": 13.41
+    },
+    {
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Gourmet Beans",
+      "Revenue": 6798.0,
+      "Transactions": 366,
+      "Quantity": 366,
+      "RevenueSharePct": 0.97,
+      "QuantitySharePct": 0.17,
+      "ASP": 18.57
+    },
+    {
+      "ProductCategory": "Branded",
+      "ProductType": "Clothing",
+      "Revenue": 6163.0,
+      "Transactions": 221,
+      "Quantity": 221,
+      "RevenueSharePct": 0.88,
+      "QuantitySharePct": 0.1,
+      "ASP": 27.89
+    },
+    {
+      "ProductCategory": "Flavours",
+      "ProductType": "Regular syrup",
+      "Revenue": 6084.8,
+      "Transactions": 4979,
+      "Quantity": 7606,
+      "RevenueSharePct": 0.87,
+      "QuantitySharePct": 3.55,
+      "ASP": 0.8
+    },
+    {
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Espresso Beans",
+      "Revenue": 5560.25,
+      "Transactions": 319,
+      "Quantity": 319,
+      "RevenueSharePct": 0.8,
+      "QuantitySharePct": 0.15,
+      "ASP": 17.43
+    },
+    {
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Chai tea",
+      "Revenue": 4301.25,
+      "Transactions": 443,
+      "Quantity": 443,
+      "RevenueSharePct": 0.62,
+      "QuantitySharePct": 0.21,
+      "ASP": 9.71
+    },
+    {
+      "ProductCategory": "Coffee beans",
+      "ProductType": "House blend Beans",
+      "Revenue": 3294.0,
+      "Transactions": 183,
+      "Quantity": 183,
+      "RevenueSharePct": 0.47,
+      "QuantitySharePct": 0.09,
+      "ASP": 18.0
+    },
+    {
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Herbal tea",
+      "Revenue": 2729.75,
+      "Transactions": 305,
+      "Quantity": 305,
+      "RevenueSharePct": 0.39,
+      "QuantitySharePct": 0.14,
+      "ASP": 8.95
+    },
+    {
+      "ProductCategory": "Packaged Chocolate",
+      "ProductType": "Drinking Chocolate",
+      "Revenue": 2728.04,
+      "Transactions": 266,
+      "Quantity": 266,
+      "RevenueSharePct": 0.39,
+      "QuantitySharePct": 0.12,
+      "ASP": 10.26
+    },
+    {
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Black tea",
+      "Revenue": 2711.85,
+      "Transactions": 303,
+      "Quantity": 303,
+      "RevenueSharePct": 0.39,
+      "QuantitySharePct": 0.14,
+      "ASP": 8.95
+    },
+    {
+      "ProductCategory": "Flavours",
+      "ProductType": "Sugar free syrup",
+      "Revenue": 2324.0,
+      "Transactions": 1811,
+      "Quantity": 2905,
+      "RevenueSharePct": 0.33,
+      "QuantitySharePct": 1.35,
+      "ASP": 0.8
+    },
+    {
+      "ProductCategory": "Packaged Chocolate",
+      "ProductType": "Organic Chocolate",
+      "Revenue": 1679.6,
+      "Transactions": 221,
+      "Quantity": 221,
+      "RevenueSharePct": 0.24,
+      "QuantitySharePct": 0.1,
+      "ASP": 7.6
+    },
+    {
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Green tea",
+      "Revenue": 1470.75,
+      "Transactions": 159,
+      "Quantity": 159,
+      "RevenueSharePct": 0.21,
+      "QuantitySharePct": 0.07,
+      "ASP": 9.25
+    },
+    {
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Green beans",
+      "Revenue": 1340.0,
+      "Transactions": 134,
+      "Quantity": 134,
+      "RevenueSharePct": 0.19,
+      "QuantitySharePct": 0.06,
+      "ASP": 10.0
+    }
+  ],
+  "top10_products_revenue": [
+    {
+      "ProductID": 61,
+      "ProductCategory": "Drinking Chocolate",
+      "ProductType": "Hot chocolate",
+      "ProductDetail": "Sustainably Grown Organic Lg",
+      "Revenue": 21151.75,
+      "Transactions": 2961,
+      "Quantity": 4453,
+      "RevenueSharePct": 3.03,
+      "QuantitySharePct": 2.08,
+      "ASP": 4.75
+    },
+    {
+      "ProductID": 59,
+      "ProductCategory": "Drinking Chocolate",
+      "ProductType": "Hot chocolate",
+      "ProductDetail": "Dark chocolate Lg",
+      "Revenue": 21006.0,
+      "Transactions": 3029,
+      "Quantity": 4668,
+      "RevenueSharePct": 3.01,
+      "QuantitySharePct": 2.18,
+      "ASP": 4.5
+    },
+    {
+      "ProductID": 39,
+      "ProductCategory": "Coffee",
+      "ProductType": "Barista Espresso",
+      "ProductDetail": "Latte Rg",
+      "Revenue": 19112.25,
+      "Transactions": 2896,
+      "Quantity": 4497,
+      "RevenueSharePct": 2.73,
+      "QuantitySharePct": 2.1,
+      "ASP": 4.25
+    },
+    {
+      "ProductID": 41,
+      "ProductCategory": "Coffee",
+      "ProductType": "Barista Espresso",
+      "ProductDetail": "Cappuccino Lg",
+      "Revenue": 17641.75,
+      "Transactions": 2772,
+      "Quantity": 4151,
+      "RevenueSharePct": 2.52,
+      "QuantitySharePct": 1.94,
+      "ASP": 4.25
+    },
+    {
+      "ProductID": 55,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Chai tea",
+      "ProductDetail": "Morning Sunrise Chai Lg",
+      "Revenue": 17384.0,
+      "Transactions": 2830,
+      "Quantity": 4346,
+      "RevenueSharePct": 2.49,
+      "QuantitySharePct": 2.03,
+      "ASP": 4.0
+    },
+    {
+      "ProductID": 38,
+      "ProductCategory": "Coffee",
+      "ProductType": "Barista Espresso",
+      "ProductDetail": "Latte",
+      "Revenue": 17257.5,
+      "Transactions": 2990,
+      "Quantity": 4602,
+      "RevenueSharePct": 2.47,
+      "QuantitySharePct": 2.15,
+      "ASP": 3.75
+    },
+    {
+      "ProductID": 36,
+      "ProductCategory": "Coffee",
+      "ProductType": "Premium brewed coffee",
+      "ProductDetail": "Jamaican Coffee River Lg",
+      "Revenue": 16481.25,
+      "Transactions": 2911,
+      "Quantity": 4395,
+      "RevenueSharePct": 2.36,
+      "QuantitySharePct": 2.05,
+      "ASP": 3.75
+    },
+    {
+      "ProductID": 60,
+      "ProductCategory": "Drinking Chocolate",
+      "ProductType": "Hot chocolate",
+      "ProductDetail": "Sustainably Grown Organic Rg",
+      "Revenue": 16233.75,
+      "Transactions": 2842,
+      "Quantity": 4329,
+      "RevenueSharePct": 2.32,
+      "QuantitySharePct": 2.02,
+      "ASP": 3.75
+    },
+    {
+      "ProductID": 40,
+      "ProductCategory": "Coffee",
+      "ProductType": "Barista Espresso",
+      "ProductDetail": "Cappuccino",
+      "Revenue": 15997.5,
+      "Transactions": 2793,
+      "Quantity": 4266,
+      "RevenueSharePct": 2.29,
+      "QuantitySharePct": 1.99,
+      "ASP": 3.75
+    },
+    {
+      "ProductID": 27,
+      "ProductCategory": "Coffee",
+      "ProductType": "Organic brewed coffee",
+      "ProductDetail": "Brazilian Lg",
+      "Revenue": 15109.5,
+      "Transactions": 2771,
+      "Quantity": 4317,
+      "RevenueSharePct": 2.16,
+      "QuantitySharePct": 2.01,
+      "ASP": 3.5
+    }
+  ],
+  "top10_products_quantity": [
+    {
+      "ProductID": 50,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Black tea",
+      "ProductDetail": "Earl Grey Rg",
+      "Revenue": 11770.0,
+      "Transactions": 3053,
+      "Quantity": 4708,
+      "RevenueSharePct": 1.68,
+      "QuantitySharePct": 2.2,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 59,
+      "ProductCategory": "Drinking Chocolate",
+      "ProductType": "Hot chocolate",
+      "ProductDetail": "Dark chocolate Lg",
+      "Revenue": 21006.0,
+      "Transactions": 3029,
+      "Quantity": 4668,
+      "RevenueSharePct": 3.01,
+      "QuantitySharePct": 2.18,
+      "ASP": 4.5
+    },
+    {
+      "ProductID": 54,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Chai tea",
+      "ProductDetail": "Morning Sunrise Chai Rg",
+      "Revenue": 11607.5,
+      "Transactions": 3026,
+      "Quantity": 4643,
+      "RevenueSharePct": 1.66,
+      "QuantitySharePct": 2.16,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 38,
+      "ProductCategory": "Coffee",
+      "ProductType": "Barista Espresso",
+      "ProductDetail": "Latte",
+      "Revenue": 17257.5,
+      "Transactions": 2990,
+      "Quantity": 4602,
+      "RevenueSharePct": 2.47,
+      "QuantitySharePct": 2.15,
+      "ASP": 3.75
+    },
+    {
+      "ProductID": 44,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed herbal tea",
+      "ProductDetail": "Peppermint Rg",
+      "Revenue": 11410.0,
+      "Transactions": 2949,
+      "Quantity": 4564,
+      "RevenueSharePct": 1.63,
+      "QuantitySharePct": 2.13,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 29,
+      "ProductCategory": "Coffee",
+      "ProductType": "Gourmet brewed coffee",
+      "ProductDetail": "Columbian Medium Roast Rg",
+      "Revenue": 11367.5,
+      "Transactions": 3013,
+      "Quantity": 4547,
+      "RevenueSharePct": 1.63,
+      "QuantitySharePct": 2.12,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 52,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Chai tea",
+      "ProductDetail": "Traditional Blend Chai Rg",
+      "Revenue": 11280.0,
+      "Transactions": 2955,
+      "Quantity": 4512,
+      "RevenueSharePct": 1.61,
+      "QuantitySharePct": 2.1,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 39,
+      "ProductCategory": "Coffee",
+      "ProductType": "Barista Espresso",
+      "ProductDetail": "Latte Rg",
+      "Revenue": 19112.25,
+      "Transactions": 2896,
+      "Quantity": 4497,
+      "RevenueSharePct": 2.73,
+      "QuantitySharePct": 2.1,
+      "ASP": 4.25
+    },
+    {
+      "ProductID": 22,
+      "ProductCategory": "Coffee",
+      "ProductType": "Drip coffee",
+      "ProductDetail": "Our Old Time Diner Blend Sm",
+      "Revenue": 8968.0,
+      "Transactions": 2919,
+      "Quantity": 4484,
+      "RevenueSharePct": 1.28,
+      "QuantitySharePct": 2.09,
+      "ASP": 2.0
+    },
+    {
+      "ProductID": 46,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Green tea",
+      "ProductDetail": "Serenity Green Tea Rg",
+      "Revenue": 11192.5,
+      "Transactions": 2921,
+      "Quantity": 4477,
+      "RevenueSharePct": 1.6,
+      "QuantitySharePct": 2.09,
+      "ASP": 2.5
+    }
+  ],
+  "bottom10_products_quantity": [
+    {
+      "ProductID": 19,
+      "ProductCategory": "Packaged Chocolate",
+      "ProductType": "Drinking Chocolate",
+      "ProductDetail": "Dark chocolate",
+      "Revenue": 755.2,
+      "Transactions": 118,
+      "Quantity": 118,
+      "RevenueSharePct": 0.11,
+      "QuantitySharePct": 0.06,
+      "ASP": 6.4
+    },
+    {
+      "ProductID": 18,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Chai tea",
+      "ProductDetail": "Spicy Eye Opener Chai",
+      "Revenue": 1335.9,
+      "Transactions": 122,
+      "Quantity": 122,
+      "RevenueSharePct": 0.19,
+      "QuantitySharePct": 0.06,
+      "ASP": 10.95
+    },
+    {
+      "ProductID": 10,
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Green beans",
+      "ProductDetail": "Guatemalan Sustainably Grown",
+      "Revenue": 1340.0,
+      "Transactions": 134,
+      "Quantity": 134,
+      "RevenueSharePct": 0.19,
+      "QuantitySharePct": 0.06,
+      "ASP": 10.0
+    },
+    {
+      "ProductID": 14,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Black tea",
+      "ProductDetail": "Earl Grey",
+      "Revenue": 1270.9,
+      "Transactions": 142,
+      "Quantity": 142,
+      "RevenueSharePct": 0.18,
+      "QuantitySharePct": 0.07,
+      "ASP": 8.95
+    },
+    {
+      "ProductID": 7,
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Premium Beans",
+      "ProductDetail": "Jamacian Coffee River",
+      "Revenue": 2883.5,
+      "Transactions": 146,
+      "Quantity": 146,
+      "RevenueSharePct": 0.41,
+      "QuantitySharePct": 0.07,
+      "ASP": 19.75
+    },
+    {
+      "ProductID": 21,
+      "ProductCategory": "Packaged Chocolate",
+      "ProductType": "Drinking Chocolate",
+      "ProductDetail": "Chili Mayan",
+      "Revenue": 1972.84,
+      "Transactions": 148,
+      "Quantity": 148,
+      "RevenueSharePct": 0.28,
+      "QuantitySharePct": 0.07,
+      "ASP": 13.33
+    },
+    {
+      "ProductID": 5,
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Gourmet Beans",
+      "ProductDetail": "Columbian Medium Roast",
+      "Revenue": 2220.0,
+      "Transactions": 148,
+      "Quantity": 148,
+      "RevenueSharePct": 0.32,
+      "QuantitySharePct": 0.07,
+      "ASP": 15.0
+    },
+    {
+      "ProductID": 4,
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Espresso Beans",
+      "ProductDetail": "Primo Espresso Roast",
+      "Revenue": 3067.5,
+      "Transactions": 150,
+      "Quantity": 150,
+      "RevenueSharePct": 0.44,
+      "QuantitySharePct": 0.07,
+      "ASP": 20.45
+    },
+    {
+      "ProductID": 11,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Herbal tea",
+      "ProductDetail": "Lemon Grass",
+      "Revenue": 1360.4,
+      "Transactions": 152,
+      "Quantity": 152,
+      "RevenueSharePct": 0.19,
+      "QuantitySharePct": 0.07,
+      "ASP": 8.95
+    },
+    {
+      "ProductID": 12,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Herbal tea",
+      "ProductDetail": "Peppermint",
+      "Revenue": 1369.35,
+      "Transactions": 153,
+      "Quantity": 153,
+      "RevenueSharePct": 0.2,
+      "QuantitySharePct": 0.07,
+      "ASP": 8.95
+    }
+  ],
+  "bottom10_products_revenue": [
+    {
+      "ProductID": 19,
+      "ProductCategory": "Packaged Chocolate",
+      "ProductType": "Drinking Chocolate",
+      "ProductDetail": "Dark chocolate",
+      "Revenue": 755.2,
+      "Transactions": 118,
+      "Quantity": 118,
+      "RevenueSharePct": 0.11,
+      "QuantitySharePct": 0.06,
+      "ASP": 6.4
+    },
+    {
+      "ProductID": 14,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Black tea",
+      "ProductDetail": "Earl Grey",
+      "Revenue": 1270.9,
+      "Transactions": 142,
+      "Quantity": 142,
+      "RevenueSharePct": 0.18,
+      "QuantitySharePct": 0.07,
+      "ASP": 8.95
+    },
+    {
+      "ProductID": 18,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Chai tea",
+      "ProductDetail": "Spicy Eye Opener Chai",
+      "Revenue": 1335.9,
+      "Transactions": 122,
+      "Quantity": 122,
+      "RevenueSharePct": 0.19,
+      "QuantitySharePct": 0.06,
+      "ASP": 10.95
+    },
+    {
+      "ProductID": 10,
+      "ProductCategory": "Coffee beans",
+      "ProductType": "Green beans",
+      "ProductDetail": "Guatemalan Sustainably Grown",
+      "Revenue": 1340.0,
+      "Transactions": 134,
+      "Quantity": 134,
+      "RevenueSharePct": 0.19,
+      "QuantitySharePct": 0.06,
+      "ASP": 10.0
+    },
+    {
+      "ProductID": 11,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Herbal tea",
+      "ProductDetail": "Lemon Grass",
+      "Revenue": 1360.4,
+      "Transactions": 152,
+      "Quantity": 152,
+      "RevenueSharePct": 0.19,
+      "QuantitySharePct": 0.07,
+      "ASP": 8.95
+    },
+    {
+      "ProductID": 12,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Herbal tea",
+      "ProductDetail": "Peppermint",
+      "Revenue": 1369.35,
+      "Transactions": 153,
+      "Quantity": 153,
+      "RevenueSharePct": 0.2,
+      "QuantitySharePct": 0.07,
+      "ASP": 8.95
+    },
+    {
+      "ProductID": 16,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Chai tea",
+      "ProductDetail": "Traditional Blend Chai",
+      "Revenue": 1369.35,
+      "Transactions": 153,
+      "Quantity": 153,
+      "RevenueSharePct": 0.2,
+      "QuantitySharePct": 0.07,
+      "ASP": 8.95
+    },
+    {
+      "ProductID": 13,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Black tea",
+      "ProductDetail": "English Breakfast",
+      "Revenue": 1440.95,
+      "Transactions": 161,
+      "Quantity": 161,
+      "RevenueSharePct": 0.21,
+      "QuantitySharePct": 0.08,
+      "ASP": 8.95
+    },
+    {
+      "ProductID": 15,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Green tea",
+      "ProductDetail": "Serenity Green Tea",
+      "Revenue": 1470.75,
+      "Transactions": 159,
+      "Quantity": 159,
+      "RevenueSharePct": 0.21,
+      "QuantitySharePct": 0.07,
+      "ASP": 9.25
+    },
+    {
+      "ProductID": 17,
+      "ProductCategory": "Loose Tea",
+      "ProductType": "Chai tea",
+      "ProductDetail": "Morning Sunrise Chai",
+      "Revenue": 1596.0,
+      "Transactions": 168,
+      "Quantity": 168,
+      "RevenueSharePct": 0.23,
+      "QuantitySharePct": 0.08,
+      "ASP": 9.5
+    }
+  ],
+  "high_volume_low_price_products": [
+    {
+      "ProductID": 50,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Black tea",
+      "ProductDetail": "Earl Grey Rg",
+      "Revenue": 11770.0,
+      "Transactions": 3053,
+      "Quantity": 4708,
+      "RevenueSharePct": 1.68,
+      "QuantitySharePct": 2.2,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 54,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Chai tea",
+      "ProductDetail": "Morning Sunrise Chai Rg",
+      "Revenue": 11607.5,
+      "Transactions": 3026,
+      "Quantity": 4643,
+      "RevenueSharePct": 1.66,
+      "QuantitySharePct": 2.16,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 44,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed herbal tea",
+      "ProductDetail": "Peppermint Rg",
+      "Revenue": 11410.0,
+      "Transactions": 2949,
+      "Quantity": 4564,
+      "RevenueSharePct": 1.63,
+      "QuantitySharePct": 2.13,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 29,
+      "ProductCategory": "Coffee",
+      "ProductType": "Gourmet brewed coffee",
+      "ProductDetail": "Columbian Medium Roast Rg",
+      "Revenue": 11367.5,
+      "Transactions": 3013,
+      "Quantity": 4547,
+      "RevenueSharePct": 1.63,
+      "QuantitySharePct": 2.12,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 52,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Chai tea",
+      "ProductDetail": "Traditional Blend Chai Rg",
+      "Revenue": 11280.0,
+      "Transactions": 2955,
+      "Quantity": 4512,
+      "RevenueSharePct": 1.61,
+      "QuantitySharePct": 2.1,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 22,
+      "ProductCategory": "Coffee",
+      "ProductType": "Drip coffee",
+      "ProductDetail": "Our Old Time Diner Blend Sm",
+      "Revenue": 8968.0,
+      "Transactions": 2919,
+      "Quantity": 4484,
+      "RevenueSharePct": 1.28,
+      "QuantitySharePct": 2.09,
+      "ASP": 2.0
+    },
+    {
+      "ProductID": 46,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed Green tea",
+      "ProductDetail": "Serenity Green Tea Rg",
+      "Revenue": 11192.5,
+      "Transactions": 2921,
+      "Quantity": 4477,
+      "RevenueSharePct": 1.6,
+      "QuantitySharePct": 2.09,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 31,
+      "ProductCategory": "Coffee",
+      "ProductType": "Gourmet brewed coffee",
+      "ProductDetail": "Ethiopia Sm",
+      "Revenue": 9752.6,
+      "Transactions": 2833,
+      "Quantity": 4433,
+      "RevenueSharePct": 1.4,
+      "QuantitySharePct": 2.07,
+      "ASP": 2.2
+    },
+    {
+      "ProductID": 23,
+      "ProductCategory": "Coffee",
+      "ProductType": "Drip coffee",
+      "ProductDetail": "Our Old Time Diner Blend Rg",
+      "Revenue": 11025.0,
+      "Transactions": 2894,
+      "Quantity": 4410,
+      "RevenueSharePct": 1.58,
+      "QuantitySharePct": 2.06,
+      "ASP": 2.5
+    },
+    {
+      "ProductID": 42,
+      "ProductCategory": "Tea",
+      "ProductType": "Brewed herbal tea",
+      "ProductDetail": "Lemon Grass Rg",
+      "Revenue": 10812.5,
+      "Transactions": 2792,
+      "Quantity": 4325,
+      "RevenueSharePct": 1.55,
+      "QuantitySharePct": 2.02,
+      "ASP": 2.5
+    }
+  ],
+  "stores": [
+    {
+      "StoreID": 8,
+      "StoreLocation": "Hell's Kitchen",
+      "OperatingHours": "6:00 AM - 8:59 PM",
+      "Revenue": 236511.17,
+      "Transactions": 50735,
+      "Quantity": 71737,
+      "RevenueSharePct": 33.84,
+      "TransactionSharePct": 34.02,
+      "ATV": 4.66,
+      "ItemsPerTx": 1.41,
+      "ASP": 3.3,
+      "Rank": 1
+    },
+    {
+      "StoreID": 3,
+      "StoreLocation": "Astoria",
+      "OperatingHours": "7:00 AM - 7:59 PM",
+      "Revenue": 232243.91,
+      "Transactions": 50599,
+      "Quantity": 70991,
+      "RevenueSharePct": 33.23,
+      "TransactionSharePct": 33.93,
+      "ATV": 4.59,
+      "ItemsPerTx": 1.4,
+      "ASP": 3.27,
+      "Rank": 2
+    },
+    {
+      "StoreID": 5,
+      "StoreLocation": "Lower Manhattan",
+      "OperatingHours": "6:00 AM - 8:59 PM",
+      "Revenue": 230057.25,
+      "Transactions": 47782,
+      "Quantity": 71742,
+      "RevenueSharePct": 32.92,
+      "TransactionSharePct": 32.04,
+      "ATV": 4.81,
+      "ItemsPerTx": 1.5,
+      "ASP": 3.21,
+      "Rank": 3
+    }
+  ],
+  "store_month_revenue": [
+    {
+      "MonthNumber": 1,
+      "Astoria": 27313.66,
+      "Hell's Kitchen": 27820.65,
+      "Lower Manhattan": 26543.43
+    },
+    {
+      "MonthNumber": 2,
+      "Astoria": 25105.34,
+      "Hell's Kitchen": 25719.8,
+      "Lower Manhattan": 25320.05
+    },
+    {
+      "MonthNumber": 3,
+      "Astoria": 32835.43,
+      "Hell's Kitchen": 33110.57,
+      "Lower Manhattan": 32888.68
+    },
+    {
+      "MonthNumber": 4,
+      "Astoria": 39477.61,
+      "Hell's Kitchen": 40304.14,
+      "Lower Manhattan": 39159.33
+    },
+    {
+      "MonthNumber": 5,
+      "Astoria": 52428.76,
+      "Hell's Kitchen": 52598.93,
+      "Lower Manhattan": 51700.07
+    },
+    {
+      "MonthNumber": 6,
+      "Astoria": 55083.11,
+      "Hell's Kitchen": 56957.08,
+      "Lower Manhattan": 54445.69
+    }
+  ],
+  "store_hour_revenue": [
+    {
+      "Hour": 6,
+      "Astoria": 0.0,
+      "Hell's Kitchen": 7531.17,
+      "Lower Manhattan": 14369.1
+    },
+    {
+      "Hour": 7,
+      "Astoria": 19028.8,
+      "Hell's Kitchen": 15961.05,
+      "Lower Manhattan": 28536.62
+    },
+    {
+      "Hour": 8,
+      "Astoria": 22805.9,
+      "Hell's Kitchen": 31544.44,
+      "Lower Manhattan": 28349.53
+    },
+    {
+      "Hour": 9,
+      "Astoria": 23183.57,
+      "Hell's Kitchen": 32874.29,
+      "Lower Manhattan": 29111.67
+    },
+    {
+      "Hour": 10,
+      "Astoria": 24426.12,
+      "Hell's Kitchen": 33605.81,
+      "Lower Manhattan": 30641.46
+    },
+    {
+      "Hour": 11,
+      "Astoria": 15498.13,
+      "Hell's Kitchen": 17926.54,
+      "Lower Manhattan": 12894.47
+    },
+    {
+      "Hour": 12,
+      "Astoria": 15681.2,
+      "Hell's Kitchen": 11343.1,
+      "Lower Manhattan": 13168.49
+    },
+    {
+      "Hour": 13,
+      "Astoria": 15947.87,
+      "Hell's Kitchen": 12070.1,
+      "Lower Manhattan": 12349.48
+    },
+    {
+      "Hour": 14,
+      "Astoria": 15175.27,
+      "Hell's Kitchen": 12297.5,
+      "Lower Manhattan": 13831.97
+    },
+    {
+      "Hour": 15,
+      "Astoria": 15651.95,
+      "Hell's Kitchen": 11311.25,
+      "Lower Manhattan": 14769.9
+    },
+    {
+      "Hour": 16,
+      "Astoria": 16110.85,
+      "Hell's Kitchen": 11990.48,
+      "Lower Manhattan": 13021.42
+    },
+    {
+      "Hour": 17,
+      "Astoria": 15839.3,
+      "Hell's Kitchen": 12789.5,
+      "Lower Manhattan": 11505.51
+    },
+    {
+      "Hour": 18,
+      "Astoria": 15951.3,
+      "Hell's Kitchen": 11863.21,
+      "Lower Manhattan": 6471.69
+    },
+    {
+      "Hour": 19,
+      "Astoria": 16943.65,
+      "Hell's Kitchen": 10766.36,
+      "Lower Manhattan": 736.67
+    },
+    {
+      "Hour": 20,
+      "Astoria": 0.0,
+      "Hell's Kitchen": 2636.37,
+      "Lower Manhattan": 299.27
+    }
+  ],
+  "store_hour_transactions": [
+    {
+      "Hour": 6,
+      "Astoria": 0,
+      "Hell's Kitchen": 1676,
+      "Lower Manhattan": 2918
+    },
+    {
+      "Hour": 7,
+      "Astoria": 4181,
+      "Hell's Kitchen": 3455,
+      "Lower Manhattan": 5792
+    },
+    {
+      "Hour": 8,
+      "Astoria": 4966,
+      "Hell's Kitchen": 6909,
+      "Lower Manhattan": 5779
+    },
+    {
+      "Hour": 9,
+      "Astoria": 5083,
+      "Hell's Kitchen": 6767,
+      "Lower Manhattan": 5914
+    },
+    {
+      "Hour": 10,
+      "Astoria": 5291,
+      "Hell's Kitchen": 6957,
+      "Lower Manhattan": 6297
+    },
+    {
+      "Hour": 11,
+      "Astoria": 3413,
+      "Hell's Kitchen": 3598,
+      "Lower Manhattan": 2755
+    },
+    {
+      "Hour": 12,
+      "Astoria": 3438,
+      "Hell's Kitchen": 2442,
+      "Lower Manhattan": 2828
+    },
+    {
+      "Hour": 13,
+      "Astoria": 3456,
+      "Hell's Kitchen": 2625,
+      "Lower Manhattan": 2633
+    },
+    {
+      "Hour": 14,
+      "Astoria": 3319,
+      "Hell's Kitchen": 2754,
+      "Lower Manhattan": 2860
+    },
+    {
+      "Hour": 15,
+      "Astoria": 3423,
+      "Hell's Kitchen": 2505,
+      "Lower Manhattan": 3051
+    },
+    {
+      "Hour": 16,
+      "Astoria": 3599,
+      "Hell's Kitchen": 2691,
+      "Lower Manhattan": 2803
+    },
+    {
+      "Hour": 17,
+      "Astoria": 3402,
+      "Hell's Kitchen": 2818,
+      "Lower Manhattan": 2525
+    },
+    {
+      "Hour": 18,
+      "Astoria": 3463,
+      "Hell's Kitchen": 2608,
+      "Lower Manhattan": 1427
+    },
+    {
+      "Hour": 19,
+      "Astoria": 3565,
+      "Hell's Kitchen": 2402,
+      "Lower Manhattan": 125
+    },
+    {
+      "Hour": 20,
+      "Astoria": 0,
+      "Hell's Kitchen": 528,
+      "Lower Manhattan": 75
+    }
+  ],
+  "store_category_revenue": [
+    {
+      "ProductCategory": "Bakery",
+      "Astoria": 26599.75,
+      "Hell's Kitchen": 27386.95,
+      "Lower Manhattan": 28328.94
+    },
+    {
+      "ProductCategory": "Branded",
+      "Astoria": 5457.0,
+      "Hell's Kitchen": 1942.0,
+      "Lower Manhattan": 6208.0
+    },
+    {
+      "ProductCategory": "Coffee",
+      "Astoria": 89744.3,
+      "Hell's Kitchen": 91222.65,
+      "Lower Manhattan": 88985.5
+    },
+    {
+      "ProductCategory": "Coffee beans",
+      "Astoria": 10219.2,
+      "Hell's Kitchen": 18635.1,
+      "Lower Manhattan": 11230.95
+    },
+    {
+      "ProductCategory": "Drinking Chocolate",
+      "Astoria": 26335.25,
+      "Hell's Kitchen": 23586.25,
+      "Lower Manhattan": 22494.5
+    },
+    {
+      "ProductCategory": "Flavours",
+      "Astoria": 1764.8,
+      "Hell's Kitchen": 2876.8,
+      "Lower Manhattan": 3767.2
+    },
+    {
+      "ProductCategory": "Loose Tea",
+      "Astoria": 3194.0,
+      "Hell's Kitchen": 4461.35,
+      "Lower Manhattan": 3558.25
+    },
+    {
+      "ProductCategory": "Packaged Chocolate",
+      "Astoria": 1089.71,
+      "Hell's Kitchen": 1698.77,
+      "Lower Manhattan": 1619.16
+    },
+    {
+      "ProductCategory": "Tea",
+      "Astoria": 67839.9,
+      "Hell's Kitchen": 64701.3,
+      "Lower Manhattan": 63864.75
+    }
+  ]
+}
