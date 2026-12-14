@@ -1,0 +1,119 @@
+table DimDate
+	lineageTag: fb4ba311-7fb9-4a6d-af71-79c626f2a18a
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year
+
+	column QuarterNumber
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: QuarterNumber
+
+	column Quarter
+		dataType: string
+		sortByColumn: QuarterNumber
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column MonthNumber
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: MonthNumber
+
+	column MonthName
+		dataType: string
+		sortByColumn: MonthNumber
+		summarizeBy: none
+		sourceColumn: MonthName
+
+	column MonthShort
+		dataType: string
+		sortByColumn: MonthNumber
+		summarizeBy: none
+		sourceColumn: MonthShort
+
+	column YearMonth
+		dataType: string
+		sortByColumn: YearMonthSort
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	column YearMonthSort
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: YearMonthSort
+
+	column DayOfMonth
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: DayOfMonth
+
+	column DayName
+		dataType: string
+		sortByColumn: DayNumber
+		summarizeBy: none
+		sourceColumn: DayName
+
+	column DayShort
+		dataType: string
+		sortByColumn: DayNumber
+		summarizeBy: none
+		sourceColumn: DayShort
+
+	column DayNumber
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: DayNumber
+
+	column WeekdayWeekend
+		dataType: string
+		summarizeBy: none
+		sourceColumn: WeekdayWeekend
+
+	column IsWeekend
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: IsWeekend
+
+	partition DimDate = m
+		mode: import
+		source =
+			let
+			    MinDate = List.Min(RawTransactions[TransactionDate]),
+			    MaxDate = List.Max(RawTransactions[TransactionDate]),
+			    DayCount = Duration.Days(MaxDate - MinDate) + 1,
+			    DateList = List.Dates(MinDate, DayCount, #duration(1, 0, 0, 0)),
+			    DateTable = Table.FromList(DateList, Splitter.SplitByNothing(), {"Date"}, null, ExtraValues.Error),
+			    TypedDate = Table.TransformColumnTypes(DateTable, {{"Date", type date}}),
+			    AddYear = Table.AddColumn(TypedDate, "Year", each Date.Year([Date]), Int64.Type),
+			    AddQuarterNum = Table.AddColumn(AddYear, "QuarterNumber", each Date.QuarterOfYear([Date]), Int64.Type),
+			    AddQuarter = Table.AddColumn(AddQuarterNum, "Quarter", each "Q" & Text.From([QuarterNumber]), type text),
+			    AddMonthNum = Table.AddColumn(AddQuarter, "MonthNumber", each Date.Month([Date]), Int64.Type),
+			    AddMonthName = Table.AddColumn(AddMonthNum, "MonthName", each Date.MonthName([Date], "en-US"), type text),
+			    AddMonthShort = Table.AddColumn(AddMonthName, "MonthShort", each Text.Start([MonthName], 3), type text),
+			    AddYearMonth = Table.AddColumn(AddMonthShort, "YearMonth", each Date.ToText([Date], "yyyy-MM"), type text),
+			    AddYearMonthSort = Table.AddColumn(AddYearMonth, "YearMonthSort", each [Year] * 100 + [MonthNumber], Int64.Type),
+			    AddDayOfMonth = Table.AddColumn(AddYearMonthSort, "DayOfMonth", each Date.Day([Date]), Int64.Type),
+			    AddDayName = Table.AddColumn(AddDayOfMonth, "DayName", each Date.DayOfWeekName([Date], "en-US"), type text),
+			    AddDayShort = Table.AddColumn(AddDayName, "DayShort", each Text.Start([DayName], 3), type text),
+			    AddDayNumber = Table.AddColumn(AddDayShort, "DayNumber", each Date.DayOfWeek([Date], Day.Monday) + 1, Int64.Type),
+			    AddWeekdayWeekend = Table.AddColumn(AddDayNumber, "WeekdayWeekend", each if [DayNumber] >= 6 then "Weekend" else "Weekday", type text),
+			    AddIsWeekend = Table.AddColumn(AddWeekdayWeekend, "IsWeekend", each if [DayNumber] >= 6 then 1 else 0, Int64.Type)
+			in
+			    AddIsWeekend
