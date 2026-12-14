@@ -1,0 +1,812 @@
+{
+  "id": 0,
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "RegisteredResources",
+        "type": 1,
+        "items": [
+          {
+            "type": 202,
+            "path": "CoffeeShopTheme.json",
+            "name": "CoffeeShopTheme.json"
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": 0,
+      "name": "ReportSectionExec",
+      "displayName": "Executive Overview",
+      "ordinal": 0,
+      "width": 1280.0,
+      "height": 720.0,
+      "displayOption": 1,
+      "visualContainers": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0,
+          "width": 1280.0,
+          "height": 48.0,
+          "config": "{\"name\": \"p1_hdr\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1, \"width\": 1280, \"height\": 48, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"  MAVEN ROASTERS  |  Executive Overview\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontFamily\": \"Segoe UI\", \"fontSize\": \"15pt\", \"color\": \"#FFFFFF\"}}]}]}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 560.0,
+          "y": 8.0,
+          "z": 10.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p1_nav_0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 560, \"y\": 8, \"z\": 10, \"width\": 138, \"height\": 32, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Executive Overview'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#C68E4F'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionExec'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 705.0,
+          "y": 8.0,
+          "z": 11.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p1_nav_1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 705, \"y\": 8, \"z\": 11, \"width\": 138, \"height\": 32, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sales & Time'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionTime'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 850.0,
+          "y": 8.0,
+          "z": 12.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p1_nav_2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 850, \"y\": 8, \"z\": 12, \"width\": 138, \"height\": 32, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Performance'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionProduct'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 995.0,
+          "y": 8.0,
+          "z": 13.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p1_nav_3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 995, \"y\": 8, \"z\": 13, \"width\": 138, \"height\": 32, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Performance'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionStore'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1145.0,
+          "y": 8.0,
+          "z": 15.0,
+          "width": 120.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p1_reset\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1145, \"y\": 8, \"z\": 15, \"width\": 120, \"height\": 32, \"tabOrder\": 15}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Reset Filters'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'Bookmark'\"}}}, \"bookmark\": {\"expr\": {\"Literal\": {\"Value\": \"'BookmarkResetFilters'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 56.0,
+          "z": 20.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p1_slicer_date\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 56, \"z\": 20, \"width\": 300, \"height\": 52, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDate.Date\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Date\"}, \"Name\": \"DimDate.Date\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Date Range'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Between'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 328.0,
+          "y": 56.0,
+          "z": 21.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p1_slicer_store\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 328, \"y\": 56, \"z\": 21, \"width\": 300, \"height\": 52, \"tabOrder\": 21}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimStore.StoreLocation\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"DimStore\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"StoreLocation\"}, \"Name\": \"DimStore.StoreLocation\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Location'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 640.0,
+          "y": 56.0,
+          "z": 22.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p1_slicer_cat\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 56, \"z\": 22, \"width\": 300, \"height\": 52, \"tabOrder\": 22}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimProduct.ProductCategory\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductCategory\"}, \"Name\": \"DimProduct.ProductCategory\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Category'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 952.0,
+          "y": 56.0,
+          "z": 23.0,
+          "width": 312.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p1_slicer_month\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 952, \"y\": 56, \"z\": 23, \"width\": 312, \"height\": 52, \"tabOrder\": 23}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDate.MonthName\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"MonthName\"}, \"Name\": \"DimDate.MonthName\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 114.0,
+          "z": 24.0,
+          "width": 1248.0,
+          "height": 34.0,
+          "config": "{\"name\": \"p1_dyn_title_card\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 114, \"z\": 24, \"width\": 1248, \"height\": 34, \"tabOrder\": 24}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Dynamic Executive Title\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Dynamic Executive Title\"}, \"Name\": \"_Measures.Dynamic Executive Title\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 156.0,
+          "z": 30.0,
+          "width": 240.0,
+          "height": 92.0,
+          "config": "{\"name\": \"p1_kpi_0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 156, \"z\": 30, \"width\": 240, \"height\": 92, \"tabOrder\": 30}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total Revenue'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 268.0,
+          "y": 156.0,
+          "z": 31.0,
+          "width": 240.0,
+          "height": 92.0,
+          "config": "{\"name\": \"p1_kpi_1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 268, \"y\": 156, \"z\": 31, \"width\": 240, \"height\": 92, \"tabOrder\": 31}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Transactions\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Transactions\"}, \"Name\": \"_Measures.Total Transactions\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total Transactions'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520.0,
+          "y": 156.0,
+          "z": 32.0,
+          "width": 240.0,
+          "height": 92.0,
+          "config": "{\"name\": \"p1_kpi_2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 520, \"y\": 156, \"z\": 32, \"width\": 240, \"height\": 92, \"tabOrder\": 32}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Quantity Sold\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Quantity Sold\"}, \"Name\": \"_Measures.Total Quantity Sold\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total Quantity Sold'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 772.0,
+          "y": 156.0,
+          "z": 33.0,
+          "width": 240.0,
+          "height": 92.0,
+          "config": "{\"name\": \"p1_kpi_3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 772, \"y\": 156, \"z\": 33, \"width\": 240, \"height\": 92, \"tabOrder\": 33}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Average Transaction Value\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Average Transaction Value\"}, \"Name\": \"_Measures.Average Transaction Value\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Average Transaction Value'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1024.0,
+          "y": 156.0,
+          "z": 34.0,
+          "width": 240.0,
+          "height": 92.0,
+          "config": "{\"name\": \"p1_kpi_4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1024, \"y\": 156, \"z\": 34, \"width\": 240, \"height\": 92, \"tabOrder\": 34}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.MoM Growth Indicator\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"MoM Growth Indicator\"}, \"Name\": \"_Measures.MoM Growth Indicator\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'MoM Revenue Growth %'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 258.0,
+          "z": 40.0,
+          "width": 616.0,
+          "height": 218.0,
+          "config": "{\"name\": \"p1_monthly_rev\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 258, \"z\": 40, \"width\": 616, \"height\": 218, \"tabOrder\": 40}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDate.MonthName\", \"active\": true}], \"ColumnY\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}], \"LineY\": [{\"queryRef\": \"_Measures.MoM Revenue Growth %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"MonthName\"}, \"Name\": \"DimDate.MonthName\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"MoM Revenue Growth %\"}, \"Name\": \"_Measures.MoM Revenue Growth %\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly Revenue Trend & MoM Growth %'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648.0,
+          "y": 258.0,
+          "z": 41.0,
+          "width": 616.0,
+          "height": 218.0,
+          "config": "{\"name\": \"p1_rev_by_store\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 258, \"z\": 41, \"width\": 616, \"height\": 218, \"tabOrder\": 41}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimStore.StoreLocation\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"DimStore\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"StoreLocation\"}, \"Name\": \"DimStore.StoreLocation\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue by Store Location'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 486.0,
+          "z": 42.0,
+          "width": 616.0,
+          "height": 218.0,
+          "config": "{\"name\": \"p1_rev_by_cat\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 486, \"z\": 42, \"width\": 616, \"height\": 218, \"tabOrder\": 42}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimProduct.ProductCategory\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductCategory\"}, \"Name\": \"DimProduct.ProductCategory\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue by Product Category'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648.0,
+          "y": 486.0,
+          "z": 43.0,
+          "width": 616.0,
+          "height": 218.0,
+          "config": "{\"name\": \"p1_rev_by_dow\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 486, \"z\": 43, \"width\": 616, \"height\": 218, \"tabOrder\": 43}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDate.DayName\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"DayName\"}, \"Name\": \"DimDate.DayName\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue by Day of Week'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "filters": "[]"
+    },
+    {
+      "id": 1,
+      "name": "ReportSectionTime",
+      "displayName": "Sales & Time Analysis",
+      "ordinal": 1,
+      "width": 1280.0,
+      "height": 720.0,
+      "displayOption": 1,
+      "visualContainers": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0,
+          "width": 1280.0,
+          "height": 48.0,
+          "config": "{\"name\": \"p2_hdr\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1, \"width\": 1280, \"height\": 48, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"  MAVEN ROASTERS  |  Sales & Time Analysis\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontFamily\": \"Segoe UI\", \"fontSize\": \"15pt\", \"color\": \"#FFFFFF\"}}]}]}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 560.0,
+          "y": 8.0,
+          "z": 10.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p2_nav_0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 560, \"y\": 8, \"z\": 10, \"width\": 138, \"height\": 32, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Executive Overview'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionExec'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 705.0,
+          "y": 8.0,
+          "z": 11.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p2_nav_1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 705, \"y\": 8, \"z\": 11, \"width\": 138, \"height\": 32, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sales & Time'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#C68E4F'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionTime'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 850.0,
+          "y": 8.0,
+          "z": 12.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p2_nav_2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 850, \"y\": 8, \"z\": 12, \"width\": 138, \"height\": 32, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Performance'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionProduct'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 995.0,
+          "y": 8.0,
+          "z": 13.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p2_nav_3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 995, \"y\": 8, \"z\": 13, \"width\": 138, \"height\": 32, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Performance'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionStore'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1145.0,
+          "y": 8.0,
+          "z": 15.0,
+          "width": 120.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p2_reset\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1145, \"y\": 8, \"z\": 15, \"width\": 120, \"height\": 32, \"tabOrder\": 15}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Reset Filters'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'Bookmark'\"}}}, \"bookmark\": {\"expr\": {\"Literal\": {\"Value\": \"'BookmarkResetFilters'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 56.0,
+          "z": 20.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p2_slicer_date\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 56, \"z\": 20, \"width\": 300, \"height\": 52, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDate.Date\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Date\"}, \"Name\": \"DimDate.Date\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Date Range'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Between'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 328.0,
+          "y": 56.0,
+          "z": 21.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p2_slicer_store\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 328, \"y\": 56, \"z\": 21, \"width\": 300, \"height\": 52, \"tabOrder\": 21}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimStore.StoreLocation\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"DimStore\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"StoreLocation\"}, \"Name\": \"DimStore.StoreLocation\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Location'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 640.0,
+          "y": 56.0,
+          "z": 22.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p2_slicer_cat\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 56, \"z\": 22, \"width\": 300, \"height\": 52, \"tabOrder\": 22}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimProduct.ProductCategory\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductCategory\"}, \"Name\": \"DimProduct.ProductCategory\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Category'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 952.0,
+          "y": 56.0,
+          "z": 23.0,
+          "width": 312.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p2_slicer_month\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 952, \"y\": 56, \"z\": 23, \"width\": 312, \"height\": 52, \"tabOrder\": 23}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDate.MonthName\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"MonthName\"}, \"Name\": \"DimDate.MonthName\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 114.0,
+          "z": 24.0,
+          "width": 1248.0,
+          "height": 34.0,
+          "config": "{\"name\": \"p2_dyn_title_card\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 114, \"z\": 24, \"width\": 1248, \"height\": 34, \"tabOrder\": 24}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Dynamic Time Title\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Dynamic Time Title\"}, \"Name\": \"_Measures.Dynamic Time Title\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 156.0,
+          "z": 30.0,
+          "width": 408.0,
+          "height": 260.0,
+          "config": "{\"name\": \"p2_rev_hour\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 156, \"z\": 30, \"width\": 408, \"height\": 260, \"tabOrder\": 30}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimTime.Hour24Label\", \"active\": true}], \"ColumnY\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}], \"LineY\": [{\"queryRef\": \"_Measures.Total Transactions\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t\", \"Entity\": \"DimTime\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t\"}}, \"Property\": \"Hour24Label\"}, \"Name\": \"DimTime.Hour24Label\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Transactions\"}, \"Name\": \"_Measures.Total Transactions\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue & Transactions by Hour'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 436.0,
+          "y": 156.0,
+          "z": 31.0,
+          "width": 408.0,
+          "height": 260.0,
+          "config": "{\"name\": \"p2_dow\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 156, \"z\": 31, \"width\": 408, \"height\": 260, \"tabOrder\": 31}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDate.DayName\", \"active\": true}], \"ColumnY\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}], \"LineY\": [{\"queryRef\": \"_Measures.Total Transactions\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"DayName\"}, \"Name\": \"DimDate.DayName\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Transactions\"}, \"Name\": \"_Measures.Total Transactions\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue & Transactions by Day of Week'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856.0,
+          "y": 156.0,
+          "z": 32.0,
+          "width": 408.0,
+          "height": 260.0,
+          "config": "{\"name\": \"p2_time_period\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 156, \"z\": 32, \"width\": 408, \"height\": 260, \"tabOrder\": 32}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimTime.TimePeriod\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t\", \"Entity\": \"DimTime\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t\"}}, \"Property\": \"TimePeriod\"}, \"Name\": \"DimTime.TimePeriod\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue Share by Time Period'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 426.0,
+          "z": 33.0,
+          "width": 540.0,
+          "height": 278.0,
+          "config": "{\"name\": \"p2_day_hour_heatmap\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 426, \"z\": 33, \"width\": 540, \"height\": 278, \"tabOrder\": 33}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"DimDate.DayShort\", \"active\": true}], \"Columns\": [{\"queryRef\": \"DimTime.Hour24Label\", \"active\": true}], \"Values\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}, {\"Name\": \"t\", \"Entity\": \"DimTime\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"DayShort\"}, \"Name\": \"DimDate.DayShort\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t\"}}, \"Property\": \"Hour24Label\"}, \"Name\": \"DimTime.Hour24Label\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Day x Hour Revenue Heatmap'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 568.0,
+          "y": 426.0,
+          "z": 34.0,
+          "width": 350.0,
+          "height": 278.0,
+          "config": "{\"name\": \"p2_monthly_trend\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 568, \"y\": 426, \"z\": 34, \"width\": 350, \"height\": 278, \"tabOrder\": 34}}], \"singleVisual\": {\"visualType\": \"areaChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDate.MonthName\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"MonthName\"}, \"Name\": \"DimDate.MonthName\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly Sales Trend'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 930.0,
+          "y": 426.0,
+          "z": 35.0,
+          "width": 334.0,
+          "height": 278.0,
+          "config": "{\"name\": \"p2_wd_we\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 930, \"y\": 426, \"z\": 35, \"width\": 334, \"height\": 278, \"tabOrder\": 35}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDate.WeekdayWeekend\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Average Daily Revenue\", \"active\": true}, {\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"WeekdayWeekend\"}, \"Name\": \"DimDate.WeekdayWeekend\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Average Daily Revenue\"}, \"Name\": \"_Measures.Average Daily Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Weekday vs Weekend Comparison'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "filters": "[]"
+    },
+    {
+      "id": 2,
+      "name": "ReportSectionProduct",
+      "displayName": "Product Performance",
+      "ordinal": 2,
+      "width": 1280.0,
+      "height": 720.0,
+      "displayOption": 1,
+      "visualContainers": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0,
+          "width": 1280.0,
+          "height": 48.0,
+          "config": "{\"name\": \"p3_hdr\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1, \"width\": 1280, \"height\": 48, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"  MAVEN ROASTERS  |  Product Performance\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontFamily\": \"Segoe UI\", \"fontSize\": \"15pt\", \"color\": \"#FFFFFF\"}}]}]}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 560.0,
+          "y": 8.0,
+          "z": 10.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p3_nav_0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 560, \"y\": 8, \"z\": 10, \"width\": 138, \"height\": 32, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Executive Overview'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionExec'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 705.0,
+          "y": 8.0,
+          "z": 11.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p3_nav_1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 705, \"y\": 8, \"z\": 11, \"width\": 138, \"height\": 32, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sales & Time'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionTime'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 850.0,
+          "y": 8.0,
+          "z": 12.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p3_nav_2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 850, \"y\": 8, \"z\": 12, \"width\": 138, \"height\": 32, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Performance'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#C68E4F'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionProduct'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 995.0,
+          "y": 8.0,
+          "z": 13.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p3_nav_3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 995, \"y\": 8, \"z\": 13, \"width\": 138, \"height\": 32, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Performance'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionStore'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1145.0,
+          "y": 8.0,
+          "z": 15.0,
+          "width": 120.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p3_reset\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1145, \"y\": 8, \"z\": 15, \"width\": 120, \"height\": 32, \"tabOrder\": 15}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Reset Filters'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'Bookmark'\"}}}, \"bookmark\": {\"expr\": {\"Literal\": {\"Value\": \"'BookmarkResetFilters'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 56.0,
+          "z": 20.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p3_slicer_date\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 56, \"z\": 20, \"width\": 300, \"height\": 52, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDate.Date\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Date\"}, \"Name\": \"DimDate.Date\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Date Range'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Between'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 328.0,
+          "y": 56.0,
+          "z": 21.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p3_slicer_store\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 328, \"y\": 56, \"z\": 21, \"width\": 300, \"height\": 52, \"tabOrder\": 21}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimStore.StoreLocation\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"DimStore\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"StoreLocation\"}, \"Name\": \"DimStore.StoreLocation\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Location'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 640.0,
+          "y": 56.0,
+          "z": 22.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p3_slicer_cat\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 56, \"z\": 22, \"width\": 300, \"height\": 52, \"tabOrder\": 22}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimProduct.ProductCategory\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductCategory\"}, \"Name\": \"DimProduct.ProductCategory\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Category'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 952.0,
+          "y": 56.0,
+          "z": 23.0,
+          "width": 312.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p3_slicer_month\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 952, \"y\": 56, \"z\": 23, \"width\": 312, \"height\": 52, \"tabOrder\": 23}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDate.MonthName\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"MonthName\"}, \"Name\": \"DimDate.MonthName\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 114.0,
+          "z": 24.0,
+          "width": 1248.0,
+          "height": 34.0,
+          "config": "{\"name\": \"p3_dyn_title_card\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 114, \"z\": 24, \"width\": 1248, \"height\": 34, \"tabOrder\": 24}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Dynamic Product Title\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Dynamic Product Title\"}, \"Name\": \"_Measures.Dynamic Product Title\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 156.0,
+          "z": 30.0,
+          "width": 408.0,
+          "height": 260.0,
+          "config": "{\"name\": \"p3_cat_rev_qty\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 156, \"z\": 30, \"width\": 408, \"height\": 260, \"tabOrder\": 30}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimProduct.ProductCategory\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}, {\"queryRef\": \"_Measures.Total Quantity Sold\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductCategory\"}, \"Name\": \"DimProduct.ProductCategory\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Quantity Sold\"}, \"Name\": \"_Measures.Total Quantity Sold\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue & Quantity by Category'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 436.0,
+          "y": 156.0,
+          "z": 31.0,
+          "width": 408.0,
+          "height": 260.0,
+          "config": "{\"name\": \"p3_top10_rev\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 156, \"z\": 31, \"width\": 408, \"height\": 260, \"tabOrder\": 31}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimProduct.ProductDetail\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Product Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductDetail\"}, \"Name\": \"DimProduct.ProductDetail\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Product Revenue\"}, \"Name\": \"_Measures.Product Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top 10 Products by Revenue'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856.0,
+          "y": 156.0,
+          "z": 32.0,
+          "width": 408.0,
+          "height": 260.0,
+          "config": "{\"name\": \"p3_top10_qty\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 156, \"z\": 32, \"width\": 408, \"height\": 260, \"tabOrder\": 32}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimProduct.ProductDetail\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Product Quantity\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductDetail\"}, \"Name\": \"DimProduct.ProductDetail\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Product Quantity\"}, \"Name\": \"_Measures.Product Quantity\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top 10 Products by Quantity Sold'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 426.0,
+          "z": 33.0,
+          "width": 480.0,
+          "height": 278.0,
+          "config": "{\"name\": \"p3_bottom10_qty\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 426, \"z\": 33, \"width\": 480, \"height\": 278, \"tabOrder\": 33}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimProduct.ProductDetail\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Product Quantity\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductDetail\"}, \"Name\": \"DimProduct.ProductDetail\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Product Quantity\"}, \"Name\": \"_Measures.Product Quantity\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Bottom 10 Products by Quantity Sold'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 508.0,
+          "y": 426.0,
+          "z": 34.0,
+          "width": 756.0,
+          "height": 278.0,
+          "config": "{\"name\": \"p3_product_matrix\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 508, \"y\": 426, \"z\": 34, \"width\": 756, \"height\": 278, \"tabOrder\": 34}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"DimProduct.ProductCategory\", \"active\": true}, {\"queryRef\": \"DimProduct.ProductType\", \"active\": true}, {\"queryRef\": \"DimProduct.ProductDetail\", \"active\": true}], \"Values\": [{\"queryRef\": \"_Measures.Product Revenue\", \"active\": true}, {\"queryRef\": \"_Measures.Product Revenue Contribution %\", \"active\": true}, {\"queryRef\": \"_Measures.Product Quantity\", \"active\": true}, {\"queryRef\": \"_Measures.Product Quantity Contribution %\", \"active\": true}, {\"queryRef\": \"_Measures.Average Selling Price\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductCategory\"}, \"Name\": \"DimProduct.ProductCategory\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductType\"}, \"Name\": \"DimProduct.ProductType\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductDetail\"}, \"Name\": \"DimProduct.ProductDetail\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Product Revenue\"}, \"Name\": \"_Measures.Product Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Product Revenue Contribution %\"}, \"Name\": \"_Measures.Product Revenue Contribution %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Product Quantity\"}, \"Name\": \"_Measures.Product Quantity\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Product Quantity Contribution %\"}, \"Name\": \"_Measures.Product Quantity Contribution %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Average Selling Price\"}, \"Name\": \"_Measures.Average Selling Price\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Performance Matrix (Drill: Category -> Type -> Detail)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "filters": "[]"
+    },
+    {
+      "id": 3,
+      "name": "ReportSectionStore",
+      "displayName": "Store Performance",
+      "ordinal": 3,
+      "width": 1280.0,
+      "height": 720.0,
+      "displayOption": 1,
+      "visualContainers": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0,
+          "width": 1280.0,
+          "height": 48.0,
+          "config": "{\"name\": \"p4_hdr\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1, \"width\": 1280, \"height\": 48, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"  MAVEN ROASTERS  |  Store Performance\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontFamily\": \"Segoe UI\", \"fontSize\": \"15pt\", \"color\": \"#FFFFFF\"}}]}]}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 560.0,
+          "y": 8.0,
+          "z": 10.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p4_nav_0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 560, \"y\": 8, \"z\": 10, \"width\": 138, \"height\": 32, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Executive Overview'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionExec'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 705.0,
+          "y": 8.0,
+          "z": 11.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p4_nav_1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 705, \"y\": 8, \"z\": 11, \"width\": 138, \"height\": 32, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sales & Time'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionTime'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 850.0,
+          "y": 8.0,
+          "z": 12.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p4_nav_2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 850, \"y\": 8, \"z\": 12, \"width\": 138, \"height\": 32, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Performance'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionProduct'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 995.0,
+          "y": 8.0,
+          "z": 13.0,
+          "width": 138.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p4_nav_3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 995, \"y\": 8, \"z\": 13, \"width\": 138, \"height\": 32, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Performance'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#C68E4F'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionStore'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1145.0,
+          "y": 8.0,
+          "z": 15.0,
+          "width": 120.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p4_reset\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1145, \"y\": 8, \"z\": 15, \"width\": 120, \"height\": 32, \"tabOrder\": 15}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Reset Filters'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'Bookmark'\"}}}, \"bookmark\": {\"expr\": {\"Literal\": {\"Value\": \"'BookmarkResetFilters'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 56.0,
+          "z": 20.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p4_slicer_date\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 56, \"z\": 20, \"width\": 300, \"height\": 52, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDate.Date\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Date\"}, \"Name\": \"DimDate.Date\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Date Range'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Between'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 328.0,
+          "y": 56.0,
+          "z": 21.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p4_slicer_store\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 328, \"y\": 56, \"z\": 21, \"width\": 300, \"height\": 52, \"tabOrder\": 21}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimStore.StoreLocation\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"DimStore\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"StoreLocation\"}, \"Name\": \"DimStore.StoreLocation\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Location'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 640.0,
+          "y": 56.0,
+          "z": 22.0,
+          "width": 300.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p4_slicer_cat\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 56, \"z\": 22, \"width\": 300, \"height\": 52, \"tabOrder\": 22}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimProduct.ProductCategory\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductCategory\"}, \"Name\": \"DimProduct.ProductCategory\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Category'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 952.0,
+          "y": 56.0,
+          "z": 23.0,
+          "width": 312.0,
+          "height": 52.0,
+          "config": "{\"name\": \"p4_slicer_month\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 952, \"y\": 56, \"z\": 23, \"width\": 312, \"height\": 52, \"tabOrder\": 23}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDate.MonthName\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"MonthName\"}, \"Name\": \"DimDate.MonthName\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Month'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}], \"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 114.0,
+          "z": 24.0,
+          "width": 1248.0,
+          "height": 34.0,
+          "config": "{\"name\": \"p4_dyn_title_card\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 114, \"z\": 24, \"width\": 1248, \"height\": 34, \"tabOrder\": 24}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Dynamic Store Title\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Dynamic Store Title\"}, \"Name\": \"_Measures.Dynamic Store Title\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 156.0,
+          "z": 30.0,
+          "width": 616.0,
+          "height": 250.0,
+          "config": "{\"name\": \"p4_store_scorecard\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 156, \"z\": 30, \"width\": 616, \"height\": 250, \"tabOrder\": 30}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"DimStore.StoreLocation\", \"active\": true}, {\"queryRef\": \"_Measures.Store Revenue Rank\", \"active\": true}, {\"queryRef\": \"_Measures.Store Revenue\", \"active\": true}, {\"queryRef\": \"_Measures.Store Revenue Contribution %\", \"active\": true}, {\"queryRef\": \"_Measures.Store Transactions\", \"active\": true}, {\"queryRef\": \"_Measures.Average Revenue per Transaction by Store\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"DimStore\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"StoreLocation\"}, \"Name\": \"DimStore.StoreLocation\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Revenue Rank\"}, \"Name\": \"_Measures.Store Revenue Rank\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Revenue\"}, \"Name\": \"_Measures.Store Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Revenue Contribution %\"}, \"Name\": \"_Measures.Store Revenue Contribution %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Transactions\"}, \"Name\": \"_Measures.Store Transactions\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Average Revenue per Transaction by Store\"}, \"Name\": \"_Measures.Average Revenue per Transaction by Store\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Ranking & Performance Summary (Right-click for Store Drill-Through)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648.0,
+          "y": 156.0,
+          "z": 31.0,
+          "width": 616.0,
+          "height": 250.0,
+          "config": "{\"name\": \"p4_store_monthly\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 156, \"z\": 31, \"width\": 616, \"height\": 250, \"tabOrder\": 31}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDate.MonthName\", \"active\": true}], \"Series\": [{\"queryRef\": \"DimStore.StoreLocation\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Store Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"DimDate\", \"Type\": 0}, {\"Name\": \"s\", \"Entity\": \"DimStore\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"MonthName\"}, \"Name\": \"DimDate.MonthName\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"StoreLocation\"}, \"Name\": \"DimStore.StoreLocation\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Revenue\"}, \"Name\": \"_Measures.Store Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly Revenue by Store'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 416.0,
+          "z": 32.0,
+          "width": 616.0,
+          "height": 288.0,
+          "config": "{\"name\": \"p4_store_hourly\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 416, \"z\": 32, \"width\": 616, \"height\": 288, \"tabOrder\": 32}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimTime.Hour24Label\", \"active\": true}], \"Series\": [{\"queryRef\": \"DimStore.StoreLocation\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Store Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t\", \"Entity\": \"DimTime\", \"Type\": 0}, {\"Name\": \"s\", \"Entity\": \"DimStore\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t\"}}, \"Property\": \"Hour24Label\"}, \"Name\": \"DimTime.Hour24Label\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"StoreLocation\"}, \"Name\": \"DimStore.StoreLocation\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Revenue\"}, \"Name\": \"_Measures.Store Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Hourly Sales Comparison by Store'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648.0,
+          "y": 416.0,
+          "z": 33.0,
+          "width": 616.0,
+          "height": 288.0,
+          "config": "{\"name\": \"p4_store_cat_matrix\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 416, \"z\": 33, \"width\": 616, \"height\": 288, \"tabOrder\": 33}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"DimProduct.ProductCategory\", \"active\": true}], \"Columns\": [{\"queryRef\": \"DimStore.StoreLocation\", \"active\": true}], \"Values\": [{\"queryRef\": \"_Measures.Store Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}, {\"Name\": \"s\", \"Entity\": \"DimStore\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductCategory\"}, \"Name\": \"DimProduct.ProductCategory\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"StoreLocation\"}, \"Name\": \"DimStore.StoreLocation\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Revenue\"}, \"Name\": \"_Measures.Store Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Category Performance by Store'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "filters": "[]"
+    },
+    {
+      "id": 4,
+      "name": "ReportSectionStoreDetail",
+      "displayName": "Store Detail",
+      "ordinal": 4,
+      "width": 1280.0,
+      "height": 720.0,
+      "displayOption": 1,
+      "visualContainers": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0,
+          "width": 1280.0,
+          "height": 48.0,
+          "config": "{\"name\": \"p5_hdr\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1, \"width\": 1280, \"height\": 48, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"  MAVEN ROASTERS  |  Store Drill-Through Detail\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontFamily\": \"Segoe UI\", \"fontSize\": \"15pt\", \"color\": \"#FFFFFF\"}}]}]}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1145.0,
+          "y": 8.0,
+          "z": 10.0,
+          "width": 120.0,
+          "height": 32.0,
+          "config": "{\"name\": \"p5_back\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1145, \"y\": 8, \"z\": 10, \"width\": 120, \"height\": 32, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"actionButton\", \"drillFilterOtherVisuals\": true, \"objects\": {\"icon\": [{\"properties\": {\"shapeType\": {\"expr\": {\"Literal\": {\"Value\": \"'blank'\"}}}}}], \"text\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Back to Stores'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontFamily\": {\"expr\": {\"Literal\": {\"Value\": \"'Segoe UI'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"fill\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"fillColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#5C4033'\"}}}}}}}], \"outline\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"vcVisualLink\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"type\": {\"expr\": {\"Literal\": {\"Value\": \"'PageNavigation'\"}}}, \"destination\": {\"expr\": {\"Literal\": {\"Value\": \"'ReportSectionStore'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 64.0,
+          "z": 20.0,
+          "width": 300.0,
+          "height": 100.0,
+          "config": "{\"name\": \"p5_store_card\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 64, \"z\": 20, \"width\": 300, \"height\": 100, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Store Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Revenue\"}, \"Name\": \"_Measures.Store Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Selected Store Revenue'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 332.0,
+          "y": 64.0,
+          "z": 21.0,
+          "width": 300.0,
+          "height": 100.0,
+          "config": "{\"name\": \"p5_tx_card\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 332, \"y\": 64, \"z\": 21, \"width\": 300, \"height\": 100, \"tabOrder\": 21}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Store Transactions\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Transactions\"}, \"Name\": \"_Measures.Store Transactions\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Selected Store Transactions'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648.0,
+          "y": 64.0,
+          "z": 22.0,
+          "width": 300.0,
+          "height": 100.0,
+          "config": "{\"name\": \"p5_atv_card\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 64, \"z\": 22, \"width\": 300, \"height\": 100, \"tabOrder\": 22}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Average Revenue per Transaction by Store\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Average Revenue per Transaction by Store\"}, \"Name\": \"_Measures.Average Revenue per Transaction by Store\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Average Transaction Value'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 964.0,
+          "y": 64.0,
+          "z": 23.0,
+          "width": 300.0,
+          "height": 100.0,
+          "config": "{\"name\": \"p5_share_card\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 964, \"y\": 64, \"z\": 23, \"width\": 300, \"height\": 100, \"tabOrder\": 23}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Store Revenue Contribution %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Revenue Contribution %\"}, \"Name\": \"_Measures.Store Revenue Contribution %\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Store Revenue Share %'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16.0,
+          "y": 180.0,
+          "z": 30.0,
+          "width": 1248.0,
+          "height": 520.0,
+          "config": "{\"name\": \"p5_top_products\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 180, \"z\": 30, \"width\": 1248, \"height\": 520, \"tabOrder\": 30}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimProduct.ProductDetail\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Store Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"DimProduct\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"ProductDetail\"}, \"Name\": \"DimProduct.ProductDetail\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Store Revenue\"}, \"Name\": \"_Measures.Store Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product Revenue Breakdown for Selected Store'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{\"visibility\": 1, \"type\": 1}",
+      "filters": "[{\"name\": \"DrillThroughStoreFilter\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"DimStore\"}}, \"Property\": \"StoreLocation\"}}, \"type\": \"Categorical\", \"howCreated\": 3}]"
+    },
+    {
+      "id": 5,
+      "name": "ReportSectionTooltip",
+      "displayName": "Sales Tooltip",
+      "ordinal": 5,
+      "width": 320.0,
+      "height": 240.0,
+      "displayOption": 3,
+      "visualContainers": [
+        {
+          "x": 10.0,
+          "y": 10.0,
+          "z": 10.0,
+          "width": 145.0,
+          "height": 70.0,
+          "config": "{\"name\": \"p6_tt_rev\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 10, \"z\": 10, \"width\": 145, \"height\": 70, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Revenue\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"_Measures.Total Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 165.0,
+          "y": 10.0,
+          "z": 11.0,
+          "width": 145.0,
+          "height": 70.0,
+          "config": "{\"name\": \"p6_tt_tx\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 165, \"y\": 10, \"z\": 11, \"width\": 145, \"height\": 70, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Transactions\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Transactions\"}, \"Name\": \"_Measures.Total Transactions\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Transactions'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 90.0,
+          "z": 12.0,
+          "width": 145.0,
+          "height": 70.0,
+          "config": "{\"name\": \"p6_tt_atv\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 90, \"z\": 12, \"width\": 145, \"height\": 70, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Average Transaction Value\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Average Transaction Value\"}, \"Name\": \"_Measures.Average Transaction Value\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Tx Value'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 165.0,
+          "y": 90.0,
+          "z": 13.0,
+          "width": 145.0,
+          "height": 70.0,
+          "config": "{\"name\": \"p6_tt_qty\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 165, \"y\": 90, \"z\": 13, \"width\": 145, \"height\": 70, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Quantity Sold\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Quantity Sold\"}, \"Name\": \"_Measures.Total Quantity Sold\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Qty Sold'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B2F2F'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{\"visibility\": 1, \"type\": 2}",
+      "filters": "[]"
+    }
+  ],
+  "config": "{\"version\": \"5.53\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU06\", \"version\": \"5.53\", \"type\": 2}, \"customTheme\": {\"name\": \"CoffeeShopTheme.json\", \"version\": \"5.53\", \"type\": 1}}, \"activeSectionIndex\": 0, \"bookmarks\": [{\"displayName\": \"Reset Filters\", \"name\": \"BookmarkResetFilters\", \"explorationState\": {\"version\": \"1.3\", \"activeSection\": \"ReportSectionExec\", \"sections\": {}}, \"options\": {\"targetVisualNames\": [], \"suppressActiveSection\": true}}], \"defaultDrillFilterOtherVisuals\": true, \"settings\": {\"useStylableVisualContainerHeader\": true, \"exportDataMode\": 1}}",
+  "pods": []
+}
