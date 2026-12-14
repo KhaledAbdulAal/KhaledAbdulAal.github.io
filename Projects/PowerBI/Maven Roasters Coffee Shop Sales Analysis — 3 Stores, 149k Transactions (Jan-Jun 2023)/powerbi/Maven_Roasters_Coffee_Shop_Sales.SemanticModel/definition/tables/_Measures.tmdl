@@ -1,0 +1,162 @@
+table _Measures
+	lineageTag: e0e2a36d-b22d-4982-8022-681cdacde147
+
+	measure 'Total Revenue' = SUM( FactSales[Revenue] )
+		formatString: \$#,0.00
+		displayFolder: 01 Core KPIs
+		lineageTag: 17f2c47d-909e-4eb7-b7d8-44873e3eb284
+	measure 'Total Transactions' = COUNTROWS( FactSales )
+		formatString: #,0
+		displayFolder: 01 Core KPIs
+		lineageTag: c97e9cf7-6b71-4f04-8443-958b63ecb6e0
+	measure 'Total Quantity Sold' = SUM( FactSales[TransactionQty] )
+		formatString: #,0
+		displayFolder: 01 Core KPIs
+		lineageTag: 3100872f-ac41-43bd-a2e7-bb8698d3c33f
+	measure 'Average Transaction Value' = DIVIDE( [Total Revenue], [Total Transactions], 0 )
+		formatString: \$#,0.00
+		displayFolder: 01 Core KPIs
+		lineageTag: f8bda229-ed75-4d7f-81ff-407f30f9d640
+	measure 'Average Items per Transaction' = DIVIDE( [Total Quantity Sold], [Total Transactions], 0 )
+		formatString: 0.00
+		displayFolder: 01 Core KPIs
+		lineageTag: 304bd092-0859-4db7-8f7c-86152dc91869
+	measure 'Average Selling Price' = DIVIDE( [Total Revenue], [Total Quantity Sold], 0 )
+		formatString: \$#,0.00
+		displayFolder: 01 Core KPIs
+		lineageTag: 078d1b69-ab73-4e79-be21-439bde12d898
+	measure 'Active Days' = CALCULATE( DISTINCTCOUNT( FactSales[TransactionDate] ) )
+		formatString: #,0
+		displayFolder: 01 Core KPIs
+		lineageTag: 3cf88bd7-f5e2-4319-a899-b1136a52c259
+	measure 'Average Daily Revenue' = DIVIDE( [Total Revenue], [Active Days], 0 )
+		formatString: \$#,0.00
+		displayFolder: 01 Core KPIs
+		lineageTag: db0aa1a8-4093-43d8-ba5e-a93762e0f385
+	measure 'Average Daily Transactions' = DIVIDE( [Total Transactions], [Active Days], 0 )
+		formatString: #,0.0
+		displayFolder: 01 Core KPIs
+		lineageTag: 82720e9d-203a-4c55-9c74-165e3f8b1b1d
+	measure 'Previous Month Revenue' = CALCULATE( [Total Revenue], DATEADD( DimDate[Date], -1, MONTH ) )
+		formatString: \$#,0.00
+		displayFolder: 02 Time Intelligence
+		lineageTag: 4bca5dc1-fb48-44cc-8bb7-4d8d58f77b21
+	measure 'MoM Revenue Change' =
+		VAR CurrentRev = [Total Revenue]
+		VAR PrevRev = [Previous Month Revenue]
+		RETURN
+		IF( NOT ISBLANK( CurrentRev ) && NOT ISBLANK( PrevRev ), CurrentRev - PrevRev )
+		formatString: \$#,0.00;-\$#,0.00;\$0.00
+		displayFolder: 02 Time Intelligence
+		lineageTag: c26d61fa-412a-4863-a612-b4e22a621572
+	measure 'MoM Revenue Growth %' =
+		VAR CurrentRev = [Total Revenue]
+		VAR PrevRev = [Previous Month Revenue]
+		RETURN
+		IF( NOT ISBLANK( CurrentRev ) && NOT ISBLANK( PrevRev ) && PrevRev <> 0, DIVIDE( CurrentRev - PrevRev, PrevRev ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 02 Time Intelligence
+		lineageTag: 76535ad7-18f3-4558-9786-211b94582b62
+	measure 'Previous Month Transactions' = CALCULATE( [Total Transactions], DATEADD( DimDate[Date], -1, MONTH ) )
+		formatString: #,0
+		displayFolder: 02 Time Intelligence
+		lineageTag: 93604a6e-8610-446a-8107-48cf8367cf41
+	measure 'MoM Transactions Growth %' =
+		VAR CurrentTx = [Total Transactions]
+		VAR PrevTx = [Previous Month Transactions]
+		RETURN
+		IF( NOT ISBLANK( CurrentTx ) && NOT ISBLANK( PrevTx ) && PrevTx <> 0, DIVIDE( CurrentTx - PrevTx, PrevTx ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 02 Time Intelligence
+		lineageTag: daacad76-fb6a-49d9-bd51-f1a666e51892
+	measure 'Month-to-Date Revenue' = TOTALMTD( [Total Revenue], DimDate[Date] )
+		formatString: \$#,0.00
+		displayFolder: 02 Time Intelligence
+		lineageTag: fda59036-257a-488f-935e-27d85f8cbc4f
+	measure 'Running Total Revenue' =
+		VAR MaxDate = MAX( DimDate[Date] )
+		RETURN
+		CALCULATE( [Total Revenue], FILTER( ALLSELECTED( DimDate[Date] ), DimDate[Date] <= MaxDate ) )
+		formatString: \$#,0.00
+		displayFolder: 02 Time Intelligence
+		lineageTag: 420187cc-8793-406d-b75b-07139275dd7f
+	measure 'Product Revenue' = CALCULATE( [Total Revenue] )
+		formatString: \$#,0.00
+		displayFolder: 03 Product Analysis
+		lineageTag: 50f42c0a-1abe-4c7e-b654-4da1584690fe
+	measure 'Product Quantity' = CALCULATE( [Total Quantity Sold] )
+		formatString: #,0
+		displayFolder: 03 Product Analysis
+		lineageTag: 724defd0-1413-4008-8183-a3d7fdf0e640
+	measure 'Product Revenue Contribution %' = DIVIDE( [Total Revenue], CALCULATE( [Total Revenue], ALLSELECTED( DimProduct ) ), 0 )
+		formatString: 0.0%
+		displayFolder: 03 Product Analysis
+		lineageTag: 75800c23-431e-4ae7-92fa-4443c9c15f3e
+	measure 'Product Quantity Contribution %' = DIVIDE( [Total Quantity Sold], CALCULATE( [Total Quantity Sold], ALLSELECTED( DimProduct ) ), 0 )
+		formatString: 0.0%
+		displayFolder: 03 Product Analysis
+		lineageTag: aedd1974-c5ff-408d-8bcd-d1dbada9a0b8
+	measure 'Product Revenue Rank' = IF( HASONEVALUE( DimProduct[ProductDetail] ), RANKX( ALLSELECTED( DimProduct[ProductDetail] ), [Total Revenue], , DESC, Dense ) )
+		formatString: #,0
+		displayFolder: 03 Product Analysis
+		lineageTag: ff4cc210-9567-4053-a842-0c67d6ec7e76
+	measure 'Product Quantity Rank' = IF( HASONEVALUE( DimProduct[ProductDetail] ), RANKX( ALLSELECTED( DimProduct[ProductDetail] ), [Total Quantity Sold], , DESC, Dense ) )
+		formatString: #,0
+		displayFolder: 03 Product Analysis
+		lineageTag: 71b84815-cbc5-4e93-b8c6-ca50319d5b4b
+	measure 'Store Revenue' = CALCULATE( [Total Revenue] )
+		formatString: \$#,0.00
+		displayFolder: 04 Store Analysis
+		lineageTag: a17dd795-e978-4df6-b926-ae303293f23f
+	measure 'Store Transactions' = CALCULATE( [Total Transactions] )
+		formatString: #,0
+		displayFolder: 04 Store Analysis
+		lineageTag: e08c20c5-cef3-4a83-a0b0-053f173d2371
+	measure 'Store Revenue Contribution %' = DIVIDE( [Total Revenue], CALCULATE( [Total Revenue], ALLSELECTED( DimStore ) ), 0 )
+		formatString: 0.0%
+		displayFolder: 04 Store Analysis
+		lineageTag: ce52843f-9c80-4915-823d-c63f2ac61ed2
+	measure 'Average Revenue per Transaction by Store' = CALCULATE( [Average Transaction Value] )
+		formatString: \$#,0.00
+		displayFolder: 04 Store Analysis
+		lineageTag: 42d8a9b6-7181-4aca-91e7-0289782fcb60
+	measure 'Store Revenue Rank' = IF( HASONEVALUE( DimStore[StoreLocation] ), RANKX( ALLSELECTED( DimStore[StoreLocation] ), [Total Revenue], , DESC, Dense ) )
+		formatString: #,0
+		displayFolder: 04 Store Analysis
+		lineageTag: 66fb8be7-6c20-40a9-a4bf-4a0c55e59018
+	measure 'Dynamic Executive Title' = "Executive Overview | " & IF( ISFILTERED( DimStore[StoreLocation] ), CONCATENATEX( VALUES( DimStore[StoreLocation] ), DimStore[StoreLocation], ", " ), "All NYC Stores" ) & " | " & IF( ISFILTERED( DimDate[MonthName] ), CONCATENATEX( VALUES( DimDate[MonthName] ), DimDate[MonthName], ", ", DimDate[MonthNumber], ASC ), "Jan - Jun 2023" )
+		displayFolder: 05 Dynamic Titles & Formatting
+		lineageTag: 36dc11cf-f57f-4034-ac78-8ed90154a874
+	measure 'Dynamic Time Title' = "Sales & Time Analysis | " & IF( ISFILTERED( DimStore[StoreLocation] ), SELECTEDVALUE( DimStore[StoreLocation], "Selected Stores" ), "All Stores" ) & " (" & FORMAT( [Total Transactions], "#,##0" ) & " Tx)"
+		displayFolder: 05 Dynamic Titles & Formatting
+		lineageTag: bd599a39-087d-4b22-9196-2bfc35fcd0d4
+	measure 'Dynamic Product Title' = "Product Performance | " & IF( ISFILTERED( DimProduct[ProductCategory] ), SELECTEDVALUE( DimProduct[ProductCategory], "Selected Categories" ), "All 9 Categories (80 SKUs)" )
+		displayFolder: 05 Dynamic Titles & Formatting
+		lineageTag: a0ab8529-1d91-4304-bf8d-8c2098924721
+	measure 'Dynamic Store Title' = "Store Performance | Top Store: " & MAXX( TOPN( 1, VALUES( DimStore[StoreLocation] ), [Total Revenue], DESC ), DimStore[StoreLocation] )
+		displayFolder: 05 Dynamic Titles & Formatting
+		lineageTag: 5b2a1255-83fa-41b9-a84b-4a7396bfc339
+	measure 'MoM Growth Color' = IF( [MoM Revenue Growth %] >= 0, "#2E7D32", "#B71C1C" )
+		displayFolder: 05 Dynamic Titles & Formatting
+		lineageTag: 98903977-de4c-4d2c-9ce0-96302f090603
+	measure 'MoM Growth Indicator' =
+		VAR g = [MoM Revenue Growth %]
+		RETURN
+		IF( ISBLANK( g ), "Base Month", IF( g >= 0, "▲ +" & FORMAT( g, "0.0%" ), "▼ " & FORMAT( g, "0.0%" ) ) )
+		displayFolder: 05 Dynamic Titles & Formatting
+		lineageTag: 19232961-2ea1-4a02-ab10-db096b67f80f
+	measure 'Peak Hour Highlight Color' =
+		VAR PeakHr = MAXX( TOPN( 1, ALLSELECTED( DimTime[Hour] ), [Total Revenue], DESC ), DimTime[Hour] )
+		RETURN
+		IF( SELECTEDVALUE( DimTime[Hour] ) = PeakHr, "#C68E4F", "#5C4033" )
+		displayFolder: 05 Dynamic Titles & Formatting
+		lineageTag: bc693c90-5d67-4696-beb1-68e2bda96125
+
+	partition _Measures = m
+		mode: import
+		source =
+			let
+			    Source = #table({"DummyColumn"}, {{1}}),
+			    RemovedDummy = Table.RemoveColumns(Source, {"DummyColumn"})
+			in
+			    RemovedDummy
