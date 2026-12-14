@@ -1,0 +1,126 @@
+// ============================================================================
+// Maven Roasters Coffee Shop Sales - Complete DAX Measures Catalog
+// Dedicated Table: _Measures
+// ============================================================================
+
+// --- 01 Core KPIs ---
+Total Revenue =
+SUM( FactSales[Revenue] )
+
+Total Transactions =
+COUNTROWS( FactSales )
+
+Total Quantity Sold =
+SUM( FactSales[TransactionQty] )
+
+Average Transaction Value =
+DIVIDE( [Total Revenue], [Total Transactions], 0 )
+
+Average Items per Transaction =
+DIVIDE( [Total Quantity Sold], [Total Transactions], 0 )
+
+Average Selling Price =
+DIVIDE( [Total Revenue], [Total Quantity Sold], 0 )
+
+Active Days =
+CALCULATE( DISTINCTCOUNT( FactSales[TransactionDate] ) )
+
+Average Daily Revenue =
+DIVIDE( [Total Revenue], [Active Days], 0 )
+
+Average Daily Transactions =
+DIVIDE( [Total Transactions], [Active Days], 0 )
+
+// --- 02 Time Intelligence ---
+Previous Month Revenue =
+CALCULATE( [Total Revenue], DATEADD( DimDate[Date], -1, MONTH ) )
+
+MoM Revenue Change =
+VAR CurrentRev = [Total Revenue]
+VAR PrevRev = [Previous Month Revenue]
+RETURN
+IF( NOT ISBLANK( CurrentRev ) && NOT ISBLANK( PrevRev ), CurrentRev - PrevRev )
+
+MoM Revenue Growth % =
+VAR CurrentRev = [Total Revenue]
+VAR PrevRev = [Previous Month Revenue]
+RETURN
+IF( NOT ISBLANK( CurrentRev ) && NOT ISBLANK( PrevRev ) && PrevRev <> 0, DIVIDE( CurrentRev - PrevRev, PrevRev ) )
+
+Previous Month Transactions =
+CALCULATE( [Total Transactions], DATEADD( DimDate[Date], -1, MONTH ) )
+
+MoM Transactions Growth % =
+VAR CurrentTx = [Total Transactions]
+VAR PrevTx = [Previous Month Transactions]
+RETURN
+IF( NOT ISBLANK( CurrentTx ) && NOT ISBLANK( PrevTx ) && PrevTx <> 0, DIVIDE( CurrentTx - PrevTx, PrevTx ) )
+
+Month-to-Date Revenue =
+TOTALMTD( [Total Revenue], DimDate[Date] )
+
+Running Total Revenue =
+VAR MaxDate = MAX( DimDate[Date] )
+RETURN
+CALCULATE( [Total Revenue], FILTER( ALLSELECTED( DimDate[Date] ), DimDate[Date] <= MaxDate ) )
+
+// --- 03 Product Analysis ---
+Product Revenue =
+CALCULATE( [Total Revenue] )
+
+Product Quantity =
+CALCULATE( [Total Quantity Sold] )
+
+Product Revenue Contribution % =
+DIVIDE( [Total Revenue], CALCULATE( [Total Revenue], ALLSELECTED( DimProduct ) ), 0 )
+
+Product Quantity Contribution % =
+DIVIDE( [Total Quantity Sold], CALCULATE( [Total Quantity Sold], ALLSELECTED( DimProduct ) ), 0 )
+
+Product Revenue Rank =
+IF( HASONEVALUE( DimProduct[ProductDetail] ), RANKX( ALLSELECTED( DimProduct[ProductDetail] ), [Total Revenue], , DESC, Dense ) )
+
+Product Quantity Rank =
+IF( HASONEVALUE( DimProduct[ProductDetail] ), RANKX( ALLSELECTED( DimProduct[ProductDetail] ), [Total Quantity Sold], , DESC, Dense ) )
+
+// --- 04 Store Analysis ---
+Store Revenue =
+CALCULATE( [Total Revenue] )
+
+Store Transactions =
+CALCULATE( [Total Transactions] )
+
+Store Revenue Contribution % =
+DIVIDE( [Total Revenue], CALCULATE( [Total Revenue], ALLSELECTED( DimStore ) ), 0 )
+
+Average Revenue per Transaction by Store =
+CALCULATE( [Average Transaction Value] )
+
+Store Revenue Rank =
+IF( HASONEVALUE( DimStore[StoreLocation] ), RANKX( ALLSELECTED( DimStore[StoreLocation] ), [Total Revenue], , DESC, Dense ) )
+
+// --- 05 Dynamic Titles & Formatting ---
+Dynamic Executive Title =
+"Executive Overview | " & IF( ISFILTERED( DimStore[StoreLocation] ), CONCATENATEX( VALUES( DimStore[StoreLocation] ), DimStore[StoreLocation], ", " ), "All NYC Stores" ) & " | " & IF( ISFILTERED( DimDate[MonthName] ), CONCATENATEX( VALUES( DimDate[MonthName] ), DimDate[MonthName], ", ", DimDate[MonthNumber], ASC ), "Jan - Jun 2023" )
+
+Dynamic Time Title =
+"Sales & Time Analysis | " & IF( ISFILTERED( DimStore[StoreLocation] ), SELECTEDVALUE( DimStore[StoreLocation], "Selected Stores" ), "All Stores" ) & " (" & FORMAT( [Total Transactions], "#,##0" ) & " Tx)"
+
+Dynamic Product Title =
+"Product Performance | " & IF( ISFILTERED( DimProduct[ProductCategory] ), SELECTEDVALUE( DimProduct[ProductCategory], "Selected Categories" ), "All 9 Categories (80 SKUs)" )
+
+Dynamic Store Title =
+"Store Performance | Top Store: " & MAXX( TOPN( 1, VALUES( DimStore[StoreLocation] ), [Total Revenue], DESC ), DimStore[StoreLocation] )
+
+MoM Growth Color =
+IF( [MoM Revenue Growth %] >= 0, "#2E7D32", "#B71C1C" )
+
+MoM Growth Indicator =
+VAR g = [MoM Revenue Growth %]
+RETURN
+IF( ISBLANK( g ), "Base Month", IF( g >= 0, "▲ +" & FORMAT( g, "0.0%" ), "▼ " & FORMAT( g, "0.0%" ) ) )
+
+Peak Hour Highlight Color =
+VAR PeakHr = MAXX( TOPN( 1, ALLSELECTED( DimTime[Hour] ), [Total Revenue], DESC ), DimTime[Hour] )
+RETURN
+IF( SELECTEDVALUE( DimTime[Hour] ) = PeakHr, "#C68E4F", "#5C4033" )
