@@ -62,9 +62,9 @@ EXPERIENCE = [
         "Taught data cleaning, analysis, visualization and dashboard development with industry-relevant tools.",
         "Gave continuous feedback to help learners apply analytical concepts to real business problems.",
     ]),
-    ("Freelance Data Analyst, Khamsat and Mostaql", "October 2022 - Present", [
+    ("Freelance Data Analyst, Khamsat and Mostaql", "October 2024 - Present", [
         "Delivered data analysis work for clients on the Khamsat and Mostaql freelance platforms "
-        "since October 2022.",
+        "since October 2024.",
         "Khamsat profile at level 2 with 13 clients and 10 ratings; Mostaql profile with one completed "
         "project rated 5.0.",
         "Typical work: cleaning and validating raw data, building Excel reports and dashboards, and "
