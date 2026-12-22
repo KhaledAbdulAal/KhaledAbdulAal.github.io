@@ -90,6 +90,9 @@ OLIST_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/m
              "Olist%20E-Commerce%20Performance%20Analysis%20%E2%80%94%2099%2C441%20Orders%20(2016-2018)")
 HOTEL_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/Python/"
               "Hotel%20Booking%20Demand%20Analysis%20%E2%80%94%20119%2C390%20Bookings%20(2015-2017)")
+DATACO_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/PowerBI/"
+               "Supply%20Chain%20%26%20Logistics%20Analytics%20%E2%80%94%20DataCo%2C%20180k%20Line%20"
+               "Items%20(2015-2018)")
 
 PROJECTS = [
     ("NileTech Retail 2024-2025: Commercial Profitability &amp; Operations Dashboard | Microsoft Excel", [
@@ -178,6 +181,12 @@ PROJECTS = [
         "Rating (3.0), Total Quantity Sold (149,970).",
         "Tools: Microsoft Excel, Pivot Tables, Data Cleaning, Data Analysis.",
     ], None, None),
+
+    ("Supply Chain &amp; Logistics Analytics, DataCo (2015-2018) | Power BI", [
+        "End-to-end Power BI case study on the DataCo supply chain dataset: 180,519 line items modeled into a "
+        "Kimball star schema with 57 DAX measures, delivered as a five-page dashboard.",
+        "Analyzed $33.05M net sales across 65,752 orders.",
+    ], "github.com/KhaledAbdulAal/KhaledAbdulAal.github.io", DATACO_REPO),
 ]
 
 EDUCATION = ("Bachelor of Computer Science, Faculty of Computer Science and Artificial Intelligence, "
