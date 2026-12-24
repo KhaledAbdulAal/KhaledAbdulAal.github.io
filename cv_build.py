@@ -1,24 +1,48 @@
-"""Build Khaled_Abdul-Aal_CV.pdf.
+"""Build Khaled_Abdul-Aal_CV.pdf — ATS-readable edition.
 
-Run from this folder:  python3 cv_build.py
-Requires reportlab. Edit the CONTENT block below to change the CV.
+Changes from the previous build (cv_build.py in KhaledAbdulAal/KhaledAbdulAal.github.io):
+  * No tables. Job headers are single paragraphs, so text extraction keeps
+    "Title, Company | Dates" on one line in reading order.
+  * Embedded TrueType font (Liberation Sans) with a proper ToUnicode map, so
+    extractors that rely on ToUnicode get clean characters.
+  * Contact details are visible plain-text URLs, not link text with a hidden href.
+  * Standard section headings: PROFESSIONAL SUMMARY, SKILLS, PROFESSIONAL EXPERIENCE,
+    PROJECTS, EDUCATION, LANGUAGES.
+  * The Accumed placement sits under PROFESSIONAL EXPERIENCE instead of its own
+    TRAINING section.
+  * One date format everywhere: "Month YYYY - Month YYYY" or "YYYY - YYYY".
+  * Body text left-aligned instead of justified.
+
+Content is unchanged apart from keywords already present in Khaled's own portfolio
+site copy (business intelligence, reporting, KPI, data validation).
+
+Run from this folder:  python3 cv_build_ats.py
 """
 
 import os
-# The sandbox sets SOURCE_DATE_EPOCH, which makes ReportLab stamp the PDF with that
-# fixed date (it showed 1 January 2022). Drop it so the file carries its build date.
 os.environ.pop("SOURCE_DATE_EPOCH", None)
 
 from reportlab.lib.pagesizes import A4
 from reportlab.lib import colors
 from reportlab.lib.styles import ParagraphStyle
-from reportlab.lib.enums import TA_CENTER, TA_RIGHT, TA_JUSTIFY
+from reportlab.lib.enums import TA_CENTER, TA_LEFT
 from reportlab.platypus import (BaseDocTemplate, Frame, PageTemplate, Paragraph,
-                                Table, TableStyle, HRFlowable, KeepTogether)
+                                HRFlowable, KeepTogether)
+from reportlab.pdfgen.canvas import Canvas
+from functools import partial
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
 
 OUT = "Khaled_Abdul-Aal_CV.pdf"
 
-LINK = colors.HexColor("#255594")
+FONT_DIR = "/usr/share/fonts/truetype/liberation"
+pdfmetrics.registerFont(TTFont("CV", os.path.join(FONT_DIR, "LiberationSans-Regular.ttf")))
+pdfmetrics.registerFont(TTFont("CV-Bold", os.path.join(FONT_DIR, "LiberationSans-Bold.ttf")))
+pdfmetrics.registerFont(TTFont("CV-Italic", os.path.join(FONT_DIR, "LiberationSans-Italic.ttf")))
+pdfmetrics.registerFont(TTFont("CV-BoldItalic", os.path.join(FONT_DIR, "LiberationSans-BoldItalic.ttf")))
+pdfmetrics.registerFontFamily("CV", normal="CV", bold="CV-Bold",
+                              italic="CV-Italic", boldItalic="CV-BoldItalic")
+
 RULE = colors.HexColor("#888888")
 INK = colors.HexColor("#000000")
 
@@ -30,30 +54,29 @@ CONTENT_W = A4[0] - MARGIN_L - MARGIN_R
 
 # --------------------------------------------------------------------------- content
 NAME = "Khaled Abdul-Aal Saied"
-ROLE = "Data Analyst"
-CONTACT = ('khaldbdalal370@gmail.com | +20 112 009 3894 | Beni Suef, Egypt | '
-           '<link href="https://www.linkedin.com/in/khaled-abdul-aal-b20762246/" color="#255594">LinkedIn</link> | '
-           '<link href="https://www.kaggle.com/khaledabdulaal" color="#255594">Kaggle</link> | '
-           '<link href="https://khaledabdulaal.github.io/" color="#255594">khaledabdulaal.github.io</link> |')
-CONTACT2 = ('<link href="https://github.com/KhaledAbdulAal" color="#255594">'
-            'github.com/KhaledAbdulAal</link>')
+ROLE = "Data Analyst | Business Intelligence &amp; Reporting"
+CONTACT = "khaldbdalal370@gmail.com | +20 112 009 3894 | Beni Suef, Egypt"
+CONTACT2 = ("linkedin.com/in/khaled-abdul-aal-b20762246 | github.com/KhaledAbdulAal | "
+            "kaggle.com/khaledabdulaal | khaledabdulaal.github.io")
 
 PROFILE = (
-    "Data Analyst with hands-on experience in data cleaning, analysis, visualization and dashboard "
-    "development using Excel, Power BI, Python and SQL. Built end-to-end data analysis projects that turn "
-    "raw data into insights for decision-making. Currently a Data Analysis Instructor, delivering practical "
-    "training and real-world projects."
+    "Data Analyst with hands-on experience in data cleaning, data validation, analysis and reporting "
+    "using Excel, Power BI, SQL and Python. Experienced in KPI modeling and in building interactive "
+    "executive dashboards that turn raw data into insights for decision-making. Built end-to-end data "
+    "analysis projects from raw data through cleaning, analysis and dashboard delivery. Currently a Data "
+    "Analysis Instructor, delivering practical training and real-world projects."
 )
 
 SKILLS = (
     "Excel (Power Query, Power Pivot, XLOOKUP, LET, INDIRECT, OFFSET, SUMPRODUCT) | "
-    "Python (Pandas, NumPy, Matplotlib, Seaborn) | Power BI (Power Query, DAX, Star Schema) | SQL | Git | "
-    "GitHub | Statistics | Data Cleaning | Feature Engineering | Data Modeling | Data Visualization | "
-    "Dashboard Development | Machine Learning (Classification, Regression, Clustering) | Web Scraping"
+    "Python (Pandas, NumPy, Matplotlib, Seaborn) | Power BI (Power Query, DAX, Star Schema) | SQL | "
+    "Business Intelligence | Reporting | KPI Reporting | Data Cleaning | Data Validation | "
+    "Data Visualization | Dashboard Development | Data Modeling | Statistics | Feature Engineering | "
+    "Machine Learning (Classification, Regression, Clustering) | Web Scraping | Git | GitHub"
 )
 
 EXPERIENCE = [
-    ("Data Analysis Instructor, Data Route Academy", "May 2025 - Present", [
+    ("Data Analysis Instructor, Data Route Academy | May 2025 - Present", [
         "Delivered practical training in data analysis using Excel, Python, SQL and Power BI.",
         "Designed and teach a 24-lecture Data Analysis diploma and a 24-hour Excel course covering Excel, "
         "Python, SQL, Power BI and Statistics.",
@@ -62,7 +85,7 @@ EXPERIENCE = [
         "Taught data cleaning, analysis, visualization and dashboard development with industry-relevant tools.",
         "Gave continuous feedback to help learners apply analytical concepts to real business problems.",
     ]),
-    ("Freelance Data Analyst, Khamsat and Mostaql", "October 2024 - Present", [
+    ("Freelance Data Analyst, Khamsat and Mostaql | October 2024 - Present", [
         "Delivered data analysis work for clients on the Khamsat and Mostaql freelance platforms "
         "since October 2024.",
         "Khamsat profile at level 2 with 13 clients and 10 ratings; Mostaql profile with one completed "
@@ -70,10 +93,7 @@ EXPERIENCE = [
         "Typical work: cleaning and validating raw data, building Excel reports and dashboards, and "
         "answering specific business questions with the results.",
     ]),
-]
-
-TRAINING = [
-    ("Trainee, Accumed", "October 2026 - December 2026", [
+    ("Trainee, Accumed | October 2026 - December 2026", [
         "Two-month training placement at Accumed.",
     ]),
 ]
@@ -87,7 +107,7 @@ MAZAJ_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/m
               "Mazaj%20Restaurant%20Sales%20Analysis%20%E2%80%94%206%20Branches%2C%20150k%20Orders%20"
               "(2022-2024)")
 OLIST_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/Python/"
-             "Olist%20E-Commerce%20Performance%20Analysis%20%E2%80%94%2099%2C441%20Orders%20(2016-2018)")
+              "Olist%20E-Commerce%20Performance%20Analysis%20%E2%80%94%2099%2C441%20Orders%20(2016-2018)")
 HOTEL_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/Python/"
               "Hotel%20Booking%20Demand%20Analysis%20%E2%80%94%20119%2C390%20Bookings%20(2015-2017)")
 DATACO_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/main/Projects/PowerBI/"
@@ -95,7 +115,7 @@ DATACO_REPO = ("https://github.com/KhaledAbdulAal/KhaledAbdulAal.github.io/tree/
                "Items%20(2015-2018)")
 
 PROJECTS = [
-    ("NileTech Retail 2024-2025: Commercial Profitability &amp; Operations Dashboard | Microsoft Excel", [
+    ("NileTech Retail 2024 - 2025: Commercial Profitability &amp; Operations Dashboard | Microsoft Excel", [
         "Audited 4,245 raw retail transactions down to 4,200 unique orders and logged every fix in a "
         "5-column cleaning audit trail (duplicates, text and date inconsistencies, blanks kept unbiased). "
         "Revenue counted on completed orders only.",
@@ -126,7 +146,7 @@ PROJECTS = [
         "PowerPoint.",
     ], "github.com/KhaledAbdulAal/KhaledAbdulAal.github.io", EG_REPO),
 
-    ("Olist E-Commerce Performance Analysis, Brazilian Marketplace (2016-2018) | Python", [
+    ("Olist E-Commerce Performance Analysis, Brazilian Marketplace (2016 - 2018) | Python", [
         "Analyzed 99,441 orders across 9 related tables in Python, from schema verification and a data "
         "quality audit through exploratory analysis, five hypothesis tests and customer segmentation.",
         "Showed that joining orders, items and payments before aggregating inflates payment value by 26.86% "
@@ -141,7 +161,7 @@ PROJECTS = [
         "Tools: Python, Pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn, Plotly, Jupyter.",
     ], "github.com/KhaledAbdulAal/KhaledAbdulAal.github.io", OLIST_REPO),
 
-    ("Hotel Booking Demand Analysis: 119,390 Bookings at Two Portuguese Hotels (2015-2017) | Python", [
+    ("Hotel Booking Demand Analysis: 119,390 Bookings at Two Portuguese Hotels (2015 - 2017) | Python", [
         "Analyzed 119,390 bookings from July 2015 to August 2017 at a Lisbon city hotel and an Algarve "
         "resort in Python, from a data quality audit through exploratory analysis across eight business "
         "areas and five SciPy hypothesis tests.",
@@ -160,10 +180,10 @@ PROJECTS = [
         "Tools: Python, Pandas, NumPy, Matplotlib, Seaborn.",
     ], None, None),
 
-    ("Restaurant Chain Sales Analysis | Power BI &amp; SQL", [
-        "Analyzed 150,000 orders across 6 branches in Cairo, Alexandria and Mansoura between 2022 and 2024 in Power BI. Prepared data in Power Query, replacing "
-        "placeholder product names with real names via M Language mapping and adding surrogate IDs for key "
-        "dimensions.",
+    ("Restaurant Chain Sales Analysis (2022 - 2024) | Power BI &amp; SQL", [
+        "Analyzed 150,000 orders across 6 branches in Cairo, Alexandria and Mansoura between 2022 and 2024 "
+        "in Power BI. Prepared data in Power Query, replacing placeholder product names with real names via "
+        "M Language mapping and adding surrogate IDs for key dimensions.",
         "Transformed a flat table into a Star Schema: one Fact table and 6 Dimension tables, including a "
         "custom Date Dimension built in DAX.",
         "Built DAX measures for Revenue, Profit Margin, Average Order Value and MoM Growth.",
@@ -172,20 +192,21 @@ PROJECTS = [
         "Tools: Power BI, Power Query, DAX, M Language, Excel.",
     ], "github.com/KhaledAbdulAal/KhaledAbdulAal.github.io", MAZAJ_REPO),
 
-    ("Amazon Sales Analysis | Microsoft Excel", [
+    ("Amazon Sales Analysis (2022 - 2023) | Microsoft Excel", [
         "Analyzed a 50,000-order Amazon sales dataset in Excel. Cleaned the data: handled missing values, "
         "removed duplicates, standardized data types and fixed inconsistencies across key columns.",
         "Built Pivot Tables across categories, payment methods, discount levels and time periods.",
-        "Found revenue trends across 2022-2023, top categories by quantity sold (Beauty, Fashion, Books), "
+        "Found revenue trends across 2022 - 2023, top categories by quantity sold (Beauty, Fashion, Books), "
         "seasonal patterns by month and payment method distribution. KPIs: Total Revenue ($32.8M), Average "
         "Rating (3.0), Total Quantity Sold (149,970).",
         "Tools: Microsoft Excel, Pivot Tables, Data Cleaning, Data Analysis.",
     ], None, None),
 
-    ("Supply Chain &amp; Logistics Analytics, DataCo (2015-2018) | Power BI", [
+    ("Supply Chain &amp; Logistics Analytics, DataCo (2015 - 2018) | Power BI", [
         "End-to-end Power BI case study on the DataCo supply chain dataset: 180,519 line items modeled into a "
         "Kimball star schema with 57 DAX measures, delivered as a five-page dashboard.",
         "Analyzed $33.05M net sales across 65,752 orders.",
+        "Tools: Power BI, DAX, Star Schema, Data Modeling, Dashboard Design.",
     ], "github.com/KhaledAbdulAal/KhaledAbdulAal.github.io", DATACO_REPO),
 ]
 
@@ -194,16 +215,15 @@ EDUCATION = ("Bachelor of Computer Science, Faculty of Computer Science and Arti
 LANGUAGES = "Arabic (Native) | English (Intermediate, 3/5)"
 
 # --------------------------------------------------------------------------- styles
-BODY = ParagraphStyle("body", fontName="Helvetica", fontSize=8.5, leading=10.8, textColor=INK,
-                      alignment=TA_JUSTIFY, spaceAfter=0)
-H2 = ParagraphStyle("h2", fontName="Helvetica-Bold", fontSize=9.6, leading=10.4, textColor=INK,
+BODY = ParagraphStyle("body", fontName="CV", fontSize=8.5, leading=10.4, textColor=INK,
+                      alignment=TA_LEFT)
+H2 = ParagraphStyle("h2", fontName="CV-Bold", fontSize=9.6, leading=10.4, textColor=INK,
                     spaceBefore=6.0, spaceAfter=0)
-JOB = ParagraphStyle("job", fontName="Helvetica-Bold", fontSize=9, leading=11, textColor=INK)
-DATE = ParagraphStyle("date", fontName="Helvetica-Oblique", fontSize=8.5, leading=11, textColor=INK,
-                      alignment=TA_RIGHT)
-PROJ = ParagraphStyle("proj", fontName="Helvetica-Bold", fontSize=9, leading=11, textColor=INK,
+JOB = ParagraphStyle("job", fontName="CV-Bold", fontSize=9, leading=11, textColor=INK,
+                     spaceBefore=3.0, spaceAfter=0.9)
+PROJ = ParagraphStyle("proj", fontName="CV-Bold", fontSize=9, leading=11, textColor=INK,
                       spaceBefore=2.0, spaceAfter=0.0)
-BUL = ParagraphStyle("bul", parent=BODY, leftIndent=10.5, bulletIndent=1.0, bulletFontName="Helvetica",
+BUL = ParagraphStyle("bul", parent=BODY, leftIndent=10.5, bulletIndent=1.0, bulletFontName="CV",
                      bulletFontSize=8.5, spaceAfter=1.0)
 
 
@@ -217,12 +237,15 @@ def bullets(items):
 
 
 def project_block(title, items, repo_text, repo_url):
-    flow = [Paragraph(title, PROJ)]
-    flow += bullets(items)
+    # Keep the project title with at least its first bullet so a heading never
+    # lands alone at the bottom of a page. The rest of the block may flow over.
+    head = [Paragraph(title, PROJ)]
+    body = bullets(items)
+    flow = [KeepTogether(head + body[:1])] + body[1:]
     if repo_text:
         flow.append(Paragraph('Repository: <link href="%s" color="#255594">%s</link>'
                               % (repo_url, repo_text), BUL, bulletText="\u2022"))
-    return [KeepTogether(flow)]
+    return flow
 
 
 def build():
@@ -233,45 +256,26 @@ def build():
                   leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0, id="main")
     doc.addPageTemplates([PageTemplate(id="cv", frames=[frame])])
 
-    name = ParagraphStyle("name", fontName="Helvetica-Bold", fontSize=19, leading=23.1,
-                          alignment=TA_CENTER, textColor=INK, spaceAfter=0.0)
-    role = ParagraphStyle("role", fontName="Helvetica-Bold", fontSize=11, leading=13,
+    name = ParagraphStyle("name", fontName="CV-Bold", fontSize=19, leading=23.1,
+                          alignment=TA_CENTER, textColor=INK)
+    role = ParagraphStyle("role", fontName="CV-Bold", fontSize=11, leading=13,
                           alignment=TA_CENTER, textColor=INK, spaceAfter=0.4)
-    contact = ParagraphStyle("contact", fontName="Helvetica", fontSize=8, leading=10.4,
+    contact = ParagraphStyle("contact", fontName="CV", fontSize=8, leading=10.4,
                              alignment=TA_CENTER, textColor=colors.HexColor("#3d3d3d"))
 
     story = [Paragraph(NAME, name), Paragraph(ROLE, role),
              Paragraph(CONTACT, contact), Paragraph(CONTACT2, contact),
              HRFlowable(width="100%", thickness=0.7, color=RULE, spaceBefore=6.45, spaceAfter=0.7)]
 
-    story += section("Profile")
+    story += section("Professional Summary")
     story.append(Paragraph(PROFILE, BODY))
 
     story += section("Skills")
     story.append(Paragraph(SKILLS, BODY))
 
     story += section("Professional Experience")
-    for i, (title, dates, items) in enumerate(EXPERIENCE):
-        t = Table([[Paragraph(title, JOB), Paragraph(dates, DATE)]],
-                  colWidths=[CONTENT_W * 0.75, CONTENT_W * 0.25])
-        t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0),
-                               ("RIGHTPADDING", (0, 0), (-1, -1), 0),
-                               ("TOPPADDING", (0, 0), (-1, -1), 3.0 if i else 0.0),
-                               ("BOTTOMPADDING", (0, 0), (-1, -1), 0.9),
-                               ("VALIGN", (0, 0), (-1, -1), "TOP")]))
-        story.append(t)
-        story += bullets(items)
-
-    story += section("Training")
-    for i, (title, dates, items) in enumerate(TRAINING):
-        t = Table([[Paragraph(title, JOB), Paragraph(dates, DATE)]],
-                  colWidths=[CONTENT_W * 0.75, CONTENT_W * 0.25])
-        t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0),
-                               ("RIGHTPADDING", (0, 0), (-1, -1), 0),
-                               ("TOPPADDING", (0, 0), (-1, -1), 0.0),
-                               ("BOTTOMPADDING", (0, 0), (-1, -1), 0.9),
-                               ("VALIGN", (0, 0), (-1, -1), "TOP")]))
-        story.append(t)
+    for title, items in EXPERIENCE:
+        story.append(Paragraph(title, JOB))
         story += bullets(items)
 
     story += section("Projects")
@@ -284,7 +288,7 @@ def build():
     story += section("Languages")
     story.append(Paragraph(LANGUAGES, BODY))
 
-    doc.build(story)
+    doc.build(story, canvasmaker=partial(Canvas, initialFontName="CV", initialFontSize=8.5))
     print("wrote", OUT)
 
 
